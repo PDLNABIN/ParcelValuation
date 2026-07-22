@@ -1,0 +1,3 @@
+rule_id,office,municipality,ward,touches_road,road_type,road_name_contains,area_name_contains,width_operator,width_m,rate_per_aana,priority,raw_condition,source_file
+example_kathmandu_ward14_pitch_gt4,Kalanki,Kathmandu,14,true,pitch_unknown_surface,,,>,4,2000000,40,Example only: Kathmandu ward 14 pitch road greater than 4m,
+example_kathmandu_ward14_no_road,Kalanki,Kathmandu,14,false,no_road,,,,,750000,10,Example only: Kathmandu ward 14 no road,
