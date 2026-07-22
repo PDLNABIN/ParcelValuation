@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "landvalues"
+version = "0.1.0"
+description = "GIS parcel fact extraction and land valuation matching pipeline"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pyshp==3.1.4",
+    "shapely==2.1.2",
+    "pyproj==3.7.2",
+    "pandas==3.0.3",
+    "openpyxl==3.1.5",
+    "google-genai==2.12.0",
+    "rank-bm25==0.2.2",
+    "tqdm==4.68.4",
+    "chromadb",
+    "sentence-transformers",
+    "transformers<4.48.0",
+    "torch",
+    "einops",
+]
+[tool.setuptools.packages.find]
+where = ["src"]
