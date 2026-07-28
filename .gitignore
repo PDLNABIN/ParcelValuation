@@ -2,12 +2,12 @@
 __pycache__/
 *.py[cod]
 *$py.class
-
+data/raw/
 .env
 .env.*
 *.log
 
-outputs/cache/
+outputs
 outputs/**/*.xlsx
 outputs/**/*.csv
 

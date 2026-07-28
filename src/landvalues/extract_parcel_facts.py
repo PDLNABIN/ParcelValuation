@@ -9,7 +9,7 @@ import pandas as pd
 from pyproj import CRS
 from shapely.strtree import STRtree
 
-from landvalues.geo_io import Feature, first_present, read_features, read_prj
+from landvalues.geo_io import Feature, first_present, read_features
 from landvalues.road_logic import classify_road_type, parse_width_m, road_label, road_rank
 
 
@@ -56,10 +56,14 @@ def assign_admin(parcel_geom: Any, admins: list[Feature]) -> Feature | None:
     return best_admin
 
 
-def nearest_intersection_like_road(parcel_geom: Any, roads: list[Feature], max_distance_m: float = 100.0) -> tuple[str, float | None]:
+def nearest_intersection_like_road(parcel_geom: Any, roads: list[Feature], road_tree: STRtree, max_distance_m: float = 100.0) -> tuple[str, float | None]:
     point = parcel_geom.representative_point()
+    search_geom = point.buffer(max_distance_m)
+    candidate_ids = [int(i) for i in road_tree.query(search_geom)]
+    
     named: list[tuple[float, str]] = []
-    for road in roads:
+    for idx in candidate_ids:
+        road = roads[idx]
         name = str(road.properties.get("name") or "").strip()
         if not name:
             continue
@@ -82,8 +86,7 @@ def extract(args: argparse.Namespace) -> pd.DataFrame:
     road_path = data_dir / args.roads
     admin_path = data_dir / args.admin
 
-    parcel_crs: CRS = read_prj(parcel_path)
-    parcels, _ = read_features(parcel_path)
+    parcels, parcel_crs = read_features(parcel_path)
     roads, _ = read_features(road_path, target_crs=parcel_crs)
     admins, _ = read_features(admin_path, target_crs=parcel_crs)
 
@@ -110,7 +113,7 @@ def extract(args: argparse.Namespace) -> pd.DataFrame:
         connected_distance = touched_distance if touched_road else nearest_distance
         connected_props = connected_road.properties if connected_road else {}
         width_m, width_source = parse_width_m(connected_props)
-        nearest_area_name, area_distance = nearest_intersection_like_road(parcel.geometry, roads, args.area_name_search_m)
+        nearest_area_name, area_distance = nearest_intersection_like_road(parcel.geometry, roads, road_tree, args.area_name_search_m)
 
         parcel_props = parcel.properties
         admin_props = admin.properties if admin else {}
@@ -149,6 +152,7 @@ def extract(args: argparse.Namespace) -> pd.DataFrame:
                 "needs_spatial_review": yes_no(bool(spatial_review_reason)),
                 "spatial_review_reason": spatial_review_reason,
                 "data_quality_flags": quality_flags,
+                "geometry": parcel.geometry,
             }
         )
 
@@ -182,9 +186,9 @@ def data_quality_flags(admin: Feature | None, nearest_distance: float | None, ne
 def main() -> None:
     parser = argparse.ArgumentParser(description="Extract GIS facts needed for parcel valuation.")
     parser.add_argument("--data-dir", default="data/raw/gis")
-    parser.add_argument("--parcels", default="parcels.shp")
-    parser.add_argument("--roads", default="roads.shp")
-    parser.add_argument("--admin", default="admin_boundaries_kathmandu.shp")
+    parser.add_argument("--parcels", default="ParcelMaps.gpkg")
+    parser.add_argument("--roads", default="KTM_PARCEL_ROAD.gpkg")
+    parser.add_argument("--admin", default="Kathmandu.shp")
     parser.add_argument("--output", default="outputs/facts/parcel_facts.csv")
     parser.add_argument("--xlsx", default="outputs/facts/parcel_facts.xlsx")
     parser.add_argument("--touch-tolerance-m", type=float, default=3.0)
@@ -196,11 +200,12 @@ def main() -> None:
     df = extract(args)
     output = Path(args.output)
     output.parent.mkdir(parents=True, exist_ok=True)
-    df.to_csv(output, index=False, encoding="utf-8-sig")
+    df_csv = df.drop(columns=["geometry"])
+    df_csv.to_csv(output, index=False, encoding="utf-8-sig")
     if args.xlsx:
         xlsx = Path(args.xlsx)
         xlsx.parent.mkdir(parents=True, exist_ok=True)
-        df.to_excel(xlsx, index=False)
+        df_csv.to_excel(xlsx, index=False)
     print(f"Wrote {len(df):,} parcel fact rows to {output}")
 
 

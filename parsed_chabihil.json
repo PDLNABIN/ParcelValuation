@@ -1,0 +1,6850 @@
+
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Budhanilakantha",
+        "current_wards": [
+          1,
+          3
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "pitch_road": 1015000
+      },
+      "rates_by_width": {
+        "below_4m": 1015000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-004",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "१ (क) (ई) ४ मिटर वा सो भन्दा कम चौडाई भएका कच्चि मोटरबाटो सँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Budhanilakantha",
+        "current_wards": [
+          1,
+          3
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "kachchi_gravel": 825000
+      },
+      "rates_by_width": {
+        "below_4m": 825000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-005",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "१ (क) (उ) गोरेटो बाटो सँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Budhanilakantha",
+        "current_wards": [
+          1,
+          3
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "goreto_road": 450000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-006",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "१ (क) (ऊ) बाटो नभएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Budhanilakantha",
+        "current_wards": [
+          1,
+          3
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "no_road": 320000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-007",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "१ (ख) (अ) ४ मिटर भन्दा बढी चौडाई भएका पिचसडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Budhanilakantha",
+        "current_wards": [
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "pitch_road": 1265000
+      },
+      "rates_by_width": {
+        "4_to_6m": 1265000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-008",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "१ (ख) (आ) ४ मिटर भन्दा बढी चौडाई भएका कच्चि मोटरबाटो सँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Budhanilakantha",
+        "current_wards": [
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "kachchi_gravel": 1015000
+      },
+      "rates_by_width": {
+        "4_to_6m": 1015000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-009",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "१ (ख) (इ) ४ मिटर वा सो भन्दा कम चौडाई भएका पिचसडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Budhanilakantha",
+        "current_wards": [
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "pitch_road": 1015000
+      },
+      "rates_by_width": {
+        "below_4m": 1015000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-010",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "१ (ख) (ई) ४ मिटर वा सो भन्दा कम चौडाई भएका कच्चि मोटरबाटो सँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Budhanilakantha",
+        "current_wards": [
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "kachchi_gravel": 760000
+      },
+      "rates_by_width": {
+        "below_4m": 760000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-011",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "१ (ख) (उ) गोरेटो बाटो सँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Budhanilakantha",
+        "current_wards": [
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "goreto_road": 320000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-012",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "१ (ख) (ऊ) बाटो नभएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Budhanilakantha",
+        "current_wards": [
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "no_road": 200000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-013",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "२ (अ) ४ मिटर भन्दा बढी चौडाई भएका पिच सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "महाँकाल",
+      "administrative_bounds": {
+        "current_municipality": "Budhanilakantha"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "pitch_road": 1400000
+      },
+      "rates_by_width": {
+        "4_to_6m": 1400000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-014",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "२ (आ) ४ मिटर भन्दा बढी चौडाई भएका कच्चि मोटरबाटो सँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "महाँकाल",
+      "administrative_bounds": {
+        "current_municipality": "Budhanilakantha"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "kachchi_gravel": 1150000
+      },
+      "rates_by_width": {
+        "4_to_6m": 1150000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-015",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "२ (इ) ४ मिटर वा सो भन्दा कम चौडाई भएका पिचसडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "महाँकाल",
+      "administrative_bounds": {
+        "current_municipality": "Budhanilakantha"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "pitch_road": 1150000
+      },
+      "rates_by_width": {
+        "below_4m": 1150000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-016",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "२ (ई) ४ मिटर वा सो भन्दा कम चौडाई भएका कच्चि मोटरबाटो सँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "महाँकाल",
+      "administrative_bounds": {
+        "current_municipality": "Budhanilakantha"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "kachchi_gravel": 825000
+      },
+      "rates_by_width": {
+        "below_4m": 825000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-017",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "२ (उ) गोरेटो बाटो सँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "महाँकाल",
+      "administrative_bounds": {
+        "current_municipality": "Budhanilakantha"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "goreto_road": 450000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-018",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "२ (ऊ) बाटो नभएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "महाँकाल",
+      "administrative_bounds": {
+        "current_municipality": "Budhanilakantha"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "no_road": 320000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-019",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "३ (अ) ४ मिटर भन्दा बढि चौडाई भएका पिचसडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "विष्णु बुढानिलकण्ठ",
+      "administrative_bounds": {
+        "current_municipality": "Budhanilakantha"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "pitch_road": 1400000
+      },
+      "rates_by_width": {
+        "4_to_6m": 1400000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-020",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "३ (आ) ४ मिटर भन्दा बढि चौडाई भएका कच्चिमोटर बाटो सँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "विष्णु बुढानिलकण्ठ",
+      "administrative_bounds": {
+        "current_municipality": "Budhanilakantha"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "kachchi_gravel": 1150000
+      },
+      "rates_by_width": {
+        "4_to_6m": 1150000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-021",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "३ (इ) ४ मिटर वा सो भन्दा कम चौडाई भएका पिचसडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "विष्णु बुढानिलकण्ठ",
+      "administrative_bounds": {
+        "current_municipality": "Budhanilakantha"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "pitch_road": 1150000
+      },
+      "rates_by_width": {
+        "below_4m": 1150000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-022",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "३ (ई) ४ मिटर वा सो भन्दा कम चौडाई भएका कच्चिमोटर बाटो सँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "विष्णु बुढानिलकण्ठ",
+      "administrative_bounds": {
+        "current_municipality": "Budhanilakantha"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "kachchi_gravel": 825000
+      },
+      "rates_by_width": {
+        "below_4m": 825000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-023",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "३ (उ) गोरेटो बाटो सँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "विष्णु बुढानिलकण्ठ",
+      "administrative_bounds": {
+        "current_municipality": "Budhanilakantha"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "goreto_road": 450000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-024",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "३ (ऊ) बाटो नभएको जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "विष्णु बुढानिलकण्ठ",
+      "administrative_bounds": {
+        "current_municipality": "Budhanilakantha"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "no_road": 320000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-025",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "४ (अ) ४ मिटर भन्दा बढी चौडाई भएका पिचसडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "चपली भद्रकाली",
+      "administrative_bounds": {
+        "current_municipality": "Budhanilakantha"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "pitch_road": 1400000
+      },
+      "rates_by_width": {
+        "4_to_6m": 1400000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-026",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "४ (आ) ४ मिटर भन्दा बढि चौडाई भएका कच्चि मोटर बाटो सँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "चपली भद्रकाली",
+      "administrative_bounds": {
+        "current_municipality": "Budhanilakantha"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "kachchi_gravel": 1150000
+      },
+      "rates_by_width": {
+        "4_to_6m": 1150000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-027",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "४ (इ) ४ मिटर वा सो भन्दा कम चौडाई भएका पिचसडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "चपली भद्रकाली",
+      "administrative_bounds": {
+        "current_municipality": "Budhanilakantha"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "pitch_road": 1150000
+      },
+      "rates_by_width": {
+        "below_4m": 1150000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-028",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "४ (ई) ४ मिटर वा सो भन्दा कम चौडाई भएका कच्चि मोटर बाटो सँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "चपली भद्रकाली",
+      "administrative_bounds": {
+        "current_municipality": "Budhanilakantha"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "kachchi_gravel": 825000
+      },
+      "rates_by_width": {
+        "below_4m": 825000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-029",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "४ (उ) गोरेटो बाटा सँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "चपली भद्रकाली",
+      "administrative_bounds": {
+        "current_municipality": "Budhanilakantha"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "goreto_road": 450000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-030",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "४ (ऊ) बाटो नभएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "चपली भद्रकाली",
+      "administrative_bounds": {
+        "current_municipality": "Budhanilakantha"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "no_road": 255000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-031",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "५ (अ) ४ मिटर भन्दा बढी चौडाई भएका पिचसडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "चुनिखेल",
+      "administrative_bounds": {
+        "current_municipality": "Budhanilakantha"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "pitch_road": 900000
+      },
+      "rates_by_width": {
+        "4_to_6m": 900000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-032",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "५ (आ) ४ मिटर भन्दा बढि चौडाई भएका कच्चि मोटर बाटो सँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "चुनिखेल",
+      "administrative_bounds": {
+        "current_municipality": "Budhanilakantha"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "kachchi_gravel": 760000
+      },
+      "rates_by_width": {
+        "4_to_6m": 760000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-033",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "५ (इ) ४ मिटर वा सो भन्दा कम चौडाई भएका पिचसडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "चुनिखेल",
+      "administrative_bounds": {
+        "current_municipality": "Budhanilakantha"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "pitch_road": 760000
+      },
+      "rates_by_width": {
+        "below_4m": 760000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-034",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "५ (ई) ४ मिटर वा सो भन्दा कम चौडाई भएका कच्चि मोटर बाटो सँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "चुनिखेल",
+      "administrative_bounds": {
+        "current_municipality": "Budhanilakantha"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "kachchi_gravel": 650000
+      },
+      "rates_by_width": {
+        "below_4m": 650000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-035",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "५ (उ) गोरेटो बाटो सँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "चुनिखेल",
+      "administrative_bounds": {
+        "current_municipality": "Budhanilakantha"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "goreto_road": 320000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-036",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "५ (ऊ) बाटो नभएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "चुनिखेल",
+      "administrative_bounds": {
+        "current_municipality": "Budhanilakantha"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "no_road": 200000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-678-001",
+    "tracking": {
+      "sn_or_nirnaya_number": "६,७,८",
+      "raw_description": "६,७,८ (अ) चक्रपथ नारायण गोपाल चोकबाट बुढानीलकण्ठ सम्म जाने मूलसडक"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "चक्रपथ नारायण गोपाल चोकबाट बुढानीलकण्ठ सम्म जाने मूलसडक",
+      "administrative_bounds": {
+        "current_municipality": "Budhanilakantha"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 2150000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-678-002",
+    "tracking": {
+      "sn_or_nirnaya_number": "६,७,८",
+      "raw_description": "६,७,८ (आ) गोल्फुटार हुदै धुम्वाराही जाने मूल सडक"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "गोल्फुटार हुदै धुम्वाराही जाने मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Budhanilakantha"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1900000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-678-003",
+    "tracking": {
+      "sn_or_nirnaya_number": "६,७,८",
+      "raw_description": "६,७,८ (इ) तेन्जिङ चोक आनी गुम्वा सडक"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "तेन्जिङ चोक आनी गुम्वा सडक",
+      "administrative_bounds": {
+        "current_municipality": "Budhanilakantha"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1900000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-678-004",
+    "tracking": {
+      "sn_or_nirnaya_number": "६,७,८",
+      "raw_description": "६,७,८ (ई) साततले मिलनचोक तरकारी बजार जाने सडक"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "साततले मिलनचोक तरकारी बजार जाने सडक",
+      "administrative_bounds": {
+        "current_municipality": "Budhanilakantha"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1650000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-678-005",
+    "tracking": {
+      "sn_or_nirnaya_number": "६,७,८",
+      "raw_description": "६,७,८ (उ) साततले साप्प्रेढुङ्गा सडक"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "साततले साप्प्रेढुङ्गा सडक",
+      "administrative_bounds": {
+        "current_municipality": "Budhanilakantha"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1900000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-678-006",
+    "tracking": {
+      "sn_or_nirnaya_number": "६,७,८",
+      "raw_description": "६,७,८ (ऊ) राम मन्दिरबाट कृष्ण मन्दिर जाने सडक"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "राम मन्दिरबाट कृष्ण मन्दिर जाने सडक",
+      "administrative_bounds": {
+        "current_municipality": "Budhanilakantha"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1900000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-678-007",
+    "tracking": {
+      "sn_or_nirnaya_number": "६,७,८",
+      "raw_description": "६,७,८ (ए) विष्णुमती धोवी खोला सडक"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "विष्णुमती धोवी खोला सडक",
+      "administrative_bounds": {
+        "current_municipality": "Budhanilakantha"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1520000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-678-008",
+    "tracking": {
+      "sn_or_nirnaya_number": "६,७,८",
+      "raw_description": "६,७,८ (ऐ) धोवीखोला पुलदेखि कपन जोड्ने चुनिखेल मूल सडक"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "धोवीखोला पुलदेखि कपन जोड्ने चुनिखेल मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Budhanilakantha"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1265000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-678-009",
+    "tracking": {
+      "sn_or_nirnaya_number": "६,७,८",
+      "raw_description": "६,७,८ (क) का.म.न.पा वडा नं ६ सीमादेखि बराल पेट्रोल पम्प हुदै जोरपाटी चोक सम्म मूलसडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "का.म.न.पा वडा नं ६ सीमादेखि बराल पेट्रोल पम्प हुदै जोरपाटी चोक सम्म मूलसडकसँग जोडिएका जग्गाहरु",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 2660000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-678-010",
+    "tracking": {
+      "sn_or_nirnaya_number": "६,७,८",
+      "raw_description": "६,७,८ (ख) जोरपाटी चोकबाट ओरालो हुँदै नारायणटार हुँदै नारायणटार बाग्मती पुल सम्म मूलसडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "जोरपाटी चोकबाट ओरालो हुँदै नारायणटार हुँदै नारायणटार बाग्मती पुल सम्म मूलसडकसँग जोडिएका जग्गाहरु",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 2150000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-678-011",
+    "tracking": {
+      "sn_or_nirnaya_number": "६,७,८",
+      "raw_description": "६,७,८ (ग) जोरपाटी चोकबाट सुन्दरीजल जाने पिच सडकसंग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "जोरपाटी चोकबाट सुन्दरीजल जाने पिच सडकसंग जोडिएका जग्गाहरु",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "pitch_road": 2150000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-678-012",
+    "tracking": {
+      "sn_or_nirnaya_number": "६,७,८",
+      "raw_description": "६,७,८ (घ) वागमती करिडोर सडकसंग जोडिएको जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "वागमती करिडोर सडकसंग जोडिएको जग्गाहरु",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1900000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-678-013",
+    "tracking": {
+      "sn_or_nirnaya_number": "६,७,८",
+      "raw_description": "६,७,८ (ङ) ४ मिटर भन्दा बढी चौडाई भएको पिचसडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "जोरपाटी",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "pitch_road": 1265000
+      },
+      "rates_by_width": {
+        "4_to_6m": 1265000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-678-014",
+    "tracking": {
+      "sn_or_nirnaya_number": "६,७,८",
+      "raw_description": "६,७,८ (च) ४ मिटर भन्दा बढी चौडाई भएको कच्चि मोटरमा छुने जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "जोरपाटी",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "kachchi_gravel": 890000
+      },
+      "rates_by_width": {
+        "4_to_6m": 890000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-678-015",
+    "tracking": {
+      "sn_or_nirnaya_number": "६,७,८",
+      "raw_description": "६,७,८ (छ) ४ मिटर वा सो भन्दा कम चौडाई भएको पिचसडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "जोरपाटी",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "pitch_road": 890000
+      },
+      "rates_by_width": {
+        "below_4m": 890000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-678-016",
+    "tracking": {
+      "sn_or_nirnaya_number": "६,७,८",
+      "raw_description": "६,७,८ (ज) ४ मिटर वा सो भन्दा कम चौडाई भएको कच्चि मोटर सँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "जोरपाटी",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "kachchi_gravel": 760000
+      },
+      "rates_by_width": {
+        "below_4m": 760000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-678-017",
+    "tracking": {
+      "sn_or_nirnaya_number": "६,७,८",
+      "raw_description": "६,७,८ (झ) गोरेटो बाटो भएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "जोरपाटी",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "goreto_road": 650000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-678-018",
+    "tracking": {
+      "sn_or_nirnaya_number": "६,७,८",
+      "raw_description": "६,७,८ (ञ) बाटो नभएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "जोरपाटी",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "no_road": 380000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-678-019",
+    "tracking": {
+      "sn_or_nirnaya_number": "६,७,८",
+      "raw_description": "६,७,८ (क) वागमती करिडोर सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "वागमती करिडोर सडकसँग जोडिएका जग्गाहरु",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1015000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-678-020",
+    "tracking": {
+      "sn_or_nirnaya_number": "६,७,८",
+      "raw_description": "६,७,८ (ख) वागमती पुल सातधाम दक्षिण ढोका सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "वागमती पुल सातधाम दक्षिण ढोका सडकसँग जोडिएका जग्गाहरु",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 2280000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-678-021",
+    "tracking": {
+      "sn_or_nirnaya_number": "६,७,८",
+      "raw_description": "६,७,८ (ग) साविक गोकर्ण गा.वि.स मा पर्ने सुन्दरीजल जाने मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "साविक गोकर्ण गा.वि.स मा पर्ने सुन्दरीजल जाने मूल सडकसँग जोडिएका जग्गाहरु",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1400000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-678-022",
+    "tracking": {
+      "sn_or_nirnaya_number": "६,७,८",
+      "raw_description": "६,७,८ (घ) ४ मिटर भन्दा बढी चौडाई भएका पिचसडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "गोकर्ण",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "pitch_road": 900000
+      },
+      "rates_by_width": {
+        "4_to_6m": 900000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-678-023",
+    "tracking": {
+      "sn_or_nirnaya_number": "६,७,८",
+      "raw_description": "६,७,८ (ङ) ४ मिटर भन्दा बढी चौडाई भएका कच्चि मोटर बाटोमा छुने जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "गोकर्ण",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "kachchi_gravel": 760000
+      },
+      "rates_by_width": {
+        "4_to_6m": 760000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-678-024",
+    "tracking": {
+      "sn_or_nirnaya_number": "६,७,८",
+      "raw_description": "६,७,८ (च) ४ मिटर वा सो भन्दा कम चौडाई भएका पिचसडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "गोकर्ण",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "pitch_road": 760000
+      },
+      "rates_by_width": {
+        "below_4m": 760000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-678-025",
+    "tracking": {
+      "sn_or_nirnaya_number": "६,७,८",
+      "raw_description": "६,७,८ (छ) ४ मिटर वा सो भन्दा कम चौडाई भएका कच्चि मोटर बाटो सँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "गोकर्ण",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "kachchi_gravel": 650000
+      },
+      "rates_by_width": {
+        "below_4m": 650000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-678-026",
+    "tracking": {
+      "sn_or_nirnaya_number": "६,७,८",
+      "raw_description": "६,७,८ (ज) गोरेटो बाटो भएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "गोकर्ण",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "goreto_road": 380000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-678-027",
+    "tracking": {
+      "sn_or_nirnaya_number": "६,७,८",
+      "raw_description": "६,७,८ (झ) बाटो नभएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "गोकर्ण",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "no_road": 200000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-9-001",
+    "tracking": {
+      "sn_or_nirnaya_number": "९",
+      "raw_description": "९ क) साविक गोकर्ण सीमा देखि मंहाकाल उकालो हुँदै हाल ३ नं वडा कार्यालय चोक र हनुमान चोक देखि वस्नेत गाँउ हुँदै पौडेल गाँउ सम्म छुने जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "साविक गोकर्ण सीमा देखि मंहाकाल उकालो हुँदै हाल ३ नं वडा कार्यालय चोक र हनुमान चोक देखि वस्नेत गाँउ हुँदै पौडेल गाँउ सम्म छुने जग्गाहरु",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 900000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-9-002",
+    "tracking": {
+      "sn_or_nirnaya_number": "९",
+      "raw_description": "९ ख) डोखाडोल गणेश मन्दिरबाट वडा कार्यालय चोक र महाँकाल वडा कार्यालयबाट ढाडफेदी सम्मको मोटर बाटो सँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "डोखाडोल गणेश मन्दिरबाट वडा कार्यालय चोक र महाँकाल वडा कार्यालयबाट ढाडफेदी सम्मको मोटर बाटो सँग जोडिएका जग्गाहरु",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 650000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-9-003",
+    "tracking": {
+      "sn_or_nirnaya_number": "९",
+      "raw_description": "९ (ग) वडा कार्यालय चोक देखि खोरिया डाडा पिप्ले सम्मको मोटर बाटो सम्म जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "वडा कार्यालय चोक देखि खोरिया डाडा पिप्ले सम्मको मोटर बाटो सम्म जोडिएका जग्गाहरु",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 575000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-9-004",
+    "tracking": {
+      "sn_or_nirnaya_number": "९",
+      "raw_description": "९ (घ) अन्य ४ मिटर भन्दा बढी चौडाई भएका पिचसडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "बालुवा",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": true,
+      "rates_by_surface": {
+        "pitch_road": 510000
+      },
+      "rates_by_width": {
+        "4_to_6m": 510000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-9-005",
+    "tracking": {
+      "sn_or_nirnaya_number": "९",
+      "raw_description": "९ (ङ) अन्य ४ मिटर भन्दा बढी चौडाई भएका कच्चि मोटर बाटो सँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "बालुवा",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": true,
+      "rates_by_surface": {
+        "kachchi_gravel": 380000
+      },
+      "rates_by_width": {
+        "4_to_6m": 380000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-9-006",
+    "tracking": {
+      "sn_or_nirnaya_number": "९",
+      "raw_description": "९ (च) अन्य ४ मिटर वा सो भन्दा कम चौडाई भएका पिचसडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "बालुवा",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": true,
+      "rates_by_surface": {
+        "pitch_road": 380000
+      },
+      "rates_by_width": {
+        "below_4m": 380000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-9-007",
+    "tracking": {
+      "sn_or_nirnaya_number": "९",
+      "raw_description": "९ (छ) ४ मिटर वा सो भन्दा कम चौडाई भएका कच्चि मोटर बाटो सँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "बालुवा",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "kachchi_gravel": 260000
+      },
+      "rates_by_width": {
+        "below_4m": 260000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-9-008",
+    "tracking": {
+      "sn_or_nirnaya_number": "९",
+      "raw_description": "९ (ज) गोरेटो बाटो भएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "बालुवा",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "goreto_road": 200000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-9-009",
+    "tracking": {
+      "sn_or_nirnaya_number": "९",
+      "raw_description": "९ (झ) बाटो नभएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "बालुवा",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "no_road": 130000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-10-001",
+    "tracking": {
+      "sn_or_nirnaya_number": "१०",
+      "raw_description": "१० i. पेप्सीबाट ब्रम्हखेल मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "पेप्सीबाट ब्रम्हखेल मूल सडकसँग जोडिएका जग्गाहरु",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1550000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-10-002",
+    "tracking": {
+      "sn_or_nirnaya_number": "१०",
+      "raw_description": "१० ii. पिपल बोटबाट नर्लिङ मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "पिपल बोटबाट नर्लिङ मूल सडकसँग जोडिएका जग्गाहरु",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1800000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-10-003",
+    "tracking": {
+      "sn_or_nirnaya_number": "१०",
+      "raw_description": "१० iii. मुखिय गाँउबाट बाबाचोक मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "मुखिय गाँउबाट बाबाचोक मूल सडकसँग जोडिएका जग्गाहरु",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1550000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-10-004",
+    "tracking": {
+      "sn_or_nirnaya_number": "१०",
+      "raw_description": "१० iv. बाबा चोकबाट मिलनचोक मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "बाबा चोकबाट मिलनचोक मूल सडकसँग जोडिएका जग्गाहरु",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1550000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-10-005",
+    "tracking": {
+      "sn_or_nirnaya_number": "१०",
+      "raw_description": "१० V. तिवार टोलबाट चाँगुनारायण मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "तिवार टोलबाट चाँगुनारायण मूल सडकसँग जोडिएका जग्गाहरु",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1400000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-10-006",
+    "tracking": {
+      "sn_or_nirnaya_number": "१०",
+      "raw_description": "१० vi. दक्षिण ढोकाबाट तिवारी टोल मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "दक्षिण ढोकाबाट तिवारी टोल मूल सडकसँग जोडिएका जग्गाहरु",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 2300000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-10-007",
+    "tracking": {
+      "sn_or_nirnaya_number": "१०",
+      "raw_description": "१० vii. ग्रिनहिल सिटी भित्र मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "ग्रिनहिल सिटी भित्र मूल सडकसँग जोडिएका जग्गाहरु",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1900000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-10-008",
+    "tracking": {
+      "sn_or_nirnaya_number": "१०",
+      "raw_description": "१० viii. बाल गिताञ्जली स्कुलदेखि पेप्सी ब्रम्हखेल जोड्ने सडक"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "बाल गिताञ्जली स्कुलदेखि पेप्सी ब्रम्हखेल जोड्ने सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1520000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-10-009",
+    "tracking": {
+      "sn_or_nirnaya_number": "१०",
+      "raw_description": "१० ix. वडा भित्रका पक्की सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "मूलपानी",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "pitch_road": 1015000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-10-010",
+    "tracking": {
+      "sn_or_nirnaya_number": "१०",
+      "raw_description": "१० X. वडा भित्रका कच्ची सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "मूलपानी",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "kachchi_gravel": 760000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-10-011",
+    "tracking": {
+      "sn_or_nirnaya_number": "१०",
+      "raw_description": "१० xi. गोरेटो बाटो"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "मूलपानी",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "goreto_road": 510000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-10-012",
+    "tracking": {
+      "sn_or_nirnaya_number": "१०",
+      "raw_description": "१० xii. बाटो नभएको"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "मूलपानी",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "no_road": 400000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-001",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "(उ) साततले साप्प्रेढुङ्गा सडक"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "साततले साप्प्रेढुङ्गा सडक"
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1900000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-002",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "(ऊ) राम मन्दिरबाट कृष्ण मन्दिर जाने सडक"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "राम मन्दिरबाट कृष्ण मन्दिर जाने सडक"
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1900000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-003",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "(ए) विष्णुमती धोवी खोला सडक"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "विष्णुमती धोवी खोला सडक"
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1520000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-004",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "(ऐ) धोवीखोला पुलदेखि कपन जोड्ने चुनिखेल मूल सडक"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "धोवीखोला पुलदेखि कपन जोड्ने चुनिखेल मूल सडक"
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1265000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-005",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "(क) का.म.न.पा वडा नं ६ सीमादेखि बराल पेट्रोल पम्प हुदै जोरपाटी चोक सम्म मूलसडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "का.म.न.पा वडा नं ६ सीमादेखि बराल पेट्रोल पम्प हुदै जोरपाटी चोक सम्म मूलसडक",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 2660000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-006",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "(ख) जोरपाटी चोकबाट ओरालो हुँदै नारायणटार हुँदै नारायणटार बाग्मती पुल सम्म मूलसडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "जोरपाटी चोकबाट ओरालो हुँदै नारायणटार हुँदै नारायणटार बाग्मती पुल सम्म मूलसडक",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 2150000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-007",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "(ग) जोरपाटी चोकबाट सुन्दरीजल जाने पिच सडकसंग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "जोरपाटी चोकबाट सुन्दरीजल जाने पिच सडक",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "pitch_road": 2150000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-008",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "(घ) वागमती करिडोर सडकसंग जोडिएको जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "वागमती करिडोर सडक",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1900000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-009",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "(ङ) ४ मिटर भन्दा बढी चौडाई भएको पिचसडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": true,
+      "rates_by_surface": {
+        "pitch_road": 1265000
+      },
+      "rates_by_width": {
+        "4_to_6m": 1265000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-010",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "(च) ४ मिटर भन्दा बढी चौडाई भएको कच्चि मोटरमा छुने जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": true,
+      "rates_by_surface": {
+        "kachchi_gravel": 890000
+      },
+      "rates_by_width": {
+        "4_to_6m": 890000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-011",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "(छ) ४ मिटर वा सो भन्दा कम चौडाई भएको पिचसडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": true,
+      "rates_by_surface": {
+        "pitch_road": 890000
+      },
+      "rates_by_width": {
+        "below_4m": 890000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-012",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "(ज) ४ मिटर वा सो भन्दा कम चौडाई भएको कच्चि मोटर सँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": true,
+      "rates_by_surface": {
+        "kachchi_gravel": 760000
+      },
+      "rates_by_width": {
+        "below_4m": 760000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-013",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "(झ) गोरेटो बाटो भएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": true,
+      "rates_by_surface": {
+        "goreto_road": 650000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-014",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "(ञ) बाटो नभएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": true,
+      "rates_by_surface": {
+        "no_road": 380000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-015",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "(क) वागमती करिडोर सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "वागमती करिडोर सडक",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1015000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-016",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "(ख) वागमती पुल सातधाम दक्षिण ढोका सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "वागमती पुल सातधाम दक्षिण ढोका सडक",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 2280000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-017",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "(ग) साविक गोकर्ण गा.वि.स. मा पर्ने सुन्दरीजल जाने मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "साविक गोकर्ण गा.वि.स. मा पर्ने सुन्दरीजल जाने मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1400000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-018",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "(घ) ४ मिटर भन्दा बढी चौडाई भएका पिचसडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": true,
+      "rates_by_surface": {
+        "pitch_road": 900000
+      },
+      "rates_by_width": {
+        "4_to_6m": 900000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-019",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "(ङ) ४ मिटर भन्दा बढी चौडाई भएका कच्चि मोटर बाटोमा छुने जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": true,
+      "rates_by_surface": {
+        "kachchi_gravel": 760000
+      },
+      "rates_by_width": {
+        "4_to_6m": 760000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-020",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "(च) ४ मिटर वा सो भन्दा कम चौडाई भएका पिचसडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": true,
+      "rates_by_surface": {
+        "pitch_road": 760000
+      },
+      "rates_by_width": {
+        "below_4m": 760000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-021",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "(छ) ४ मिटर वा सो भन्दा कम चौडाई भएका कच्चि मोटर बाटो सँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": true,
+      "rates_by_surface": {
+        "kachchi_gravel": 650000
+      },
+      "rates_by_width": {
+        "below_4m": 650000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-022",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "(ज) गोरेटो बाटो भएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": true,
+      "rates_by_surface": {
+        "goreto_road": 380000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-023",
+    "tracking": {
+      "sn_or_nirnaya_number": "१",
+      "raw_description": "(झ) बाटो नभएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": true,
+      "rates_by_surface": {
+        "no_road": 200000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-024",
+    "tracking": {
+      "sn_or_nirnaya_number": "९",
+      "raw_description": "क) साविक गोकर्ण सीमा देखि मंहाकाल उकालो हुँदै हाल ३ नं वडा कार्यालय चोक र हनुमान चोक देखि वस्नेत गाँउ हुँदै पौडेल गाँउ सम्म छुने जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "साविक गोकर्ण सीमा देखि मंहाकाल उकालो हुँदै हाल ३ नं वडा कार्यालय चोक र हनुमान चोक देखि वस्नेत गाँउ हुँदै पौडेल गाँउ सम्म",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor",
+        "current_wards": [
+          3
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 900000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-025",
+    "tracking": {
+      "sn_or_nirnaya_number": "९",
+      "raw_description": "ख) डोखाडोल गणेश मन्दिरबाट वडा कार्यालय चोक र महाँकाल वडा कार्यालयबाट ढाडफेदी सम्मको मोटर बाटो सँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "डोखाडोल गणेश मन्दिरबाट वडा कार्यालय चोक र महाँकाल वडा कार्यालयबाट ढाडफेदी सम्मको मोटर बाटो",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "kachchi_gravel": 650000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-026",
+    "tracking": {
+      "sn_or_nirnaya_number": "९",
+      "raw_description": "(ग) वडा कार्यालय चोक देखि खोरिया डाडा पिप्ले सम्मको मोटर बाटो सम्म जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "वडा कार्यालय चोक देखि खोरिया डाडा पिप्ले सम्मको मोटर बाटो",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "kachchi_gravel": 575000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-027",
+    "tracking": {
+      "sn_or_nirnaya_number": "९",
+      "raw_description": "(घ) अन्य ४ मिटर भन्दा बढी चौडाई भएका पिचसडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": true,
+      "rates_by_surface": {
+        "pitch_road": 510000
+      },
+      "rates_by_width": {
+        "4_to_6m": 510000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-028",
+    "tracking": {
+      "sn_or_nirnaya_number": "९",
+      "raw_description": "(ङ) अन्य ४ मिटर भन्दा बढी चौडाई भएका कच्चि मोटर बाटो सँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": true,
+      "rates_by_surface": {
+        "kachchi_gravel": 380000
+      },
+      "rates_by_width": {
+        "4_to_6m": 380000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-029",
+    "tracking": {
+      "sn_or_nirnaya_number": "९",
+      "raw_description": "(च) अन्य ४ मिटर वा सो भन्दा कम चौडाई भएका पिचसडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": true,
+      "rates_by_surface": {
+        "pitch_road": 380000
+      },
+      "rates_by_width": {
+        "below_4m": 380000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-030",
+    "tracking": {
+      "sn_or_nirnaya_number": "९",
+      "raw_description": "(छ) ४ मिटर वा सो भन्दा कम चौडाई भएका कच्चि मोटर बाटो सँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": true,
+      "rates_by_surface": {
+        "kachchi_gravel": 260000
+      },
+      "rates_by_width": {
+        "below_4m": 260000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-031",
+    "tracking": {
+      "sn_or_nirnaya_number": "९",
+      "raw_description": "(ज) गोरेटो बाटो भएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": true,
+      "rates_by_surface": {
+        "goreto_road": 200000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-032",
+    "tracking": {
+      "sn_or_nirnaya_number": "९",
+      "raw_description": "(झ) बाटो नभएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Gokarneshwor"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": true,
+      "rates_by_surface": {
+        "no_road": 130000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-033",
+    "tracking": {
+      "sn_or_nirnaya_number": "१०",
+      "raw_description": "i. पेप्सीबाट ब्रम्हखेल मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "पेप्सीबाट ब्रम्हखेल मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1550000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-034",
+    "tracking": {
+      "sn_or_nirnaya_number": "१०",
+      "raw_description": "ii. पिपल बोटबाट नर्लिङ मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "पिपल बोटबाट नर्लिङ मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1800000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-035",
+    "tracking": {
+      "sn_or_nirnaya_number": "१०",
+      "raw_description": "iii. मुखिय गाँउबाट बाबाचोक मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "मुखिय गाँउबाट बाबाचोक मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1550000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-036",
+    "tracking": {
+      "sn_or_nirnaya_number": "१०",
+      "raw_description": "iv. बाबा चोकबाट मिलनचोक मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "बाबा चोकबाट मिलनचोक मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1550000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-037",
+    "tracking": {
+      "sn_or_nirnaya_number": "१०",
+      "raw_description": "V. तिवार टोलबाट चाँगुनारायण मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "तिवार टोलबाट चाँगुनारायण मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1400000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-038",
+    "tracking": {
+      "sn_or_nirnaya_number": "१०",
+      "raw_description": "vi. दक्षिण ढोकाबाट तिवारी टोल मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "दक्षिण ढोकाबाट तिवारी टोल मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 2300000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-039",
+    "tracking": {
+      "sn_or_nirnaya_number": "१०",
+      "raw_description": "vii. ग्रिनहिल सिटी भित्र मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "ग्रिनहिल सिटी",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1900000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-040",
+    "tracking": {
+      "sn_or_nirnaya_number": "१०",
+      "raw_description": "viii. बाल गिताञ्जली स्कुलदेखि पेप्सी ब्रम्हखेल जोड्ने सडक"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "बाल गिताञ्जली स्कुलदेखि पेप्सी ब्रम्हखेल जोड्ने सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1520000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-041",
+    "tracking": {
+      "sn_or_nirnaya_number": "१०",
+      "raw_description": "ix. वडा भित्रका पक्की सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": true,
+      "rates_by_surface": {
+        "pitch_road": 1015000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-042",
+    "tracking": {
+      "sn_or_nirnaya_number": "१०",
+      "raw_description": "X. वडा भित्रका कच्ची सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": true,
+      "rates_by_surface": {
+        "kachchi_gravel": 760000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-043",
+    "tracking": {
+      "sn_or_nirnaya_number": "१०",
+      "raw_description": "xi. गोरेटो बाटो"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": true,
+      "rates_by_surface": {
+        "goreto_road": 510000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-044",
+    "tracking": {
+      "sn_or_nirnaya_number": "१०",
+      "raw_description": "xii. बाटो नभएको"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": true,
+      "rates_by_surface": {
+        "no_road": 400000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-045",
+    "tracking": {
+      "sn_or_nirnaya_number": "११",
+      "raw_description": "i. पेप्सी ब्रम्हखेल मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "पेप्सी ब्रम्हखेल मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 2300000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-046",
+    "tracking": {
+      "sn_or_nirnaya_number": "११",
+      "raw_description": "ii. माहान्टार तेजविनायक बाबाचोक चाँगु पुल सम्म मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "माहान्टार तेजविनायक बाबाचोक चाँगु पुल सम्म मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1150000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-047",
+    "tracking": {
+      "sn_or_nirnaya_number": "११",
+      "raw_description": "iii. बोडे नर्लिङ मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "बोडे नर्लिङ मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1400000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-048",
+    "tracking": {
+      "sn_or_nirnaya_number": "११",
+      "raw_description": "iv. खहरे वीरेन्द्र चोक मूलपानी सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "खहरे वीरेन्द्र चोक मूलपानी सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1650000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-049",
+    "tracking": {
+      "sn_or_nirnaya_number": "११",
+      "raw_description": "v. कागेश्वरी मनोहरा वडा नं ९ कार्यालय हुँदै वीरेन्द्र चोक प्रहरी कार्यालयसम्म मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "कागेश्वरी मनोहरा वडा नं ९ कार्यालय हुँदै वीरेन्द्र चोक प्रहरी कार्यालयसम्म मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          9
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1650000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-050",
+    "tracking": {
+      "sn_or_nirnaya_number": "११",
+      "raw_description": "vi. गान्धी फोर्सपार्क तेजविनायक मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "गान्धी फोर्सपार्क तेजविनायक मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1650000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-051",
+    "tracking": {
+      "sn_or_nirnaya_number": "११",
+      "raw_description": "vii. थापा चोक तेजविनायक मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "थापा चोक तेजविनायक मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1015000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-052",
+    "tracking": {
+      "sn_or_nirnaya_number": "११",
+      "raw_description": "viii. हरहर महादेव फोर्सपार्क तेज विनायक मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "हरहर महादेव फोर्सपार्क तेज विनायक मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1350000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-053",
+    "tracking": {
+      "sn_or_nirnaya_number": "११",
+      "raw_description": "ix. बजरङ्गवली चोक फोर्सपार्क सम्म मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "बजरङ्गवली चोक फोर्सपार्क सम्म मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1150000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-054",
+    "tracking": {
+      "sn_or_nirnaya_number": "११",
+      "raw_description": "x. हजुरको धारा गणेश स्थान मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "हजुरको धारा गणेश स्थान मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1150000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-055",
+    "tracking": {
+      "sn_or_nirnaya_number": "११",
+      "raw_description": "xi. अम्मरसिहंचोक (वडा कार्यालय) चापाबोट मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "अम्मरसिहंचोक (वडा कार्यालय) चापाबोट मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1650000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-056",
+    "tracking": {
+      "sn_or_nirnaya_number": "११",
+      "raw_description": "xii. राधाकृष्ण मन्दिर चापाबोट मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "राधाकृष्ण मन्दिर चापाबोट मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1350000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-057",
+    "tracking": {
+      "sn_or_nirnaya_number": "११",
+      "raw_description": "xiii. लक्ष्मीनारायण चोक पिपलबोट राधाकृष्ण मन्दिर मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "लक्ष्मीनारायण चोक पिपलबोट राधाकृष्ण मन्दिर मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1015000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-058",
+    "tracking": {
+      "sn_or_nirnaya_number": "११",
+      "raw_description": "xiv. पुर्ण विनायक हजुरको धारा मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "पुर्ण विनायक हजुरको धारा मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1350000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-059",
+    "tracking": {
+      "sn_or_nirnaya_number": "११",
+      "raw_description": "xv. अम्मरसिहंचोक (वडा कार्यालय) बाट दक्षीण बोडे जाने मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "अम्मरसिहंचोक (वडा कार्यालय) बाट दक्षीण बोडे जाने मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1650000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-060",
+    "tracking": {
+      "sn_or_nirnaya_number": "११",
+      "raw_description": "xvi. बाल गिताञ्जली स्कुल देखि चालिसे दोबाटोल हुँदै पेप्सी ब्रम्हखेल मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "बाल गिताञ्जली स्कुल देखि चालिसे दोबाटोल हुँदै पेप्सी ब्रम्हखेल मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1650000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-061",
+    "tracking": {
+      "sn_or_nirnaya_number": "११",
+      "raw_description": "xvii. भित्री पिच सडक"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": true,
+      "rates_by_surface": {
+        "pitch_road": 1015000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-062",
+    "tracking": {
+      "sn_or_nirnaya_number": "११",
+      "raw_description": "xviii. बाँकी कच्ची मोटर मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": true,
+      "rates_by_surface": {
+        "kachchi_gravel": 760000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-063",
+    "tracking": {
+      "sn_or_nirnaya_number": "११",
+      "raw_description": "xix. गोरेटो बाटो"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": true,
+      "rates_by_surface": {
+        "goreto_road": 510000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-064",
+    "tracking": {
+      "sn_or_nirnaya_number": "११",
+      "raw_description": "xx. बाटो नभएको"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": true,
+      "rates_by_surface": {
+        "no_road": 380000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-065",
+    "tracking": {
+      "sn_or_nirnaya_number": "१२",
+      "raw_description": "i. वडा नं ९ सिमाना देखि तेज विनायक हुँदै गौरीनाथ मन्दिर मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "वडा नं ९ सिमाना देखि तेज विनायक हुँदै गौरीनाथ मन्दिर मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          8
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1775000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-066",
+    "tracking": {
+      "sn_or_nirnaya_number": "१२",
+      "raw_description": "ii. वागमती कोरिडोरदेखि मदन आश्रीत प्रतिष्ठान मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "वागमती कोरिडोरदेखि मदन आश्रीत प्रतिष्ठान मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          8
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1265000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-067",
+    "tracking": {
+      "sn_or_nirnaya_number": "१२",
+      "raw_description": "iii. वागमती कोरिडोरको मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "वागमती कोरिडोरको मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          8
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 2025000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-068",
+    "tracking": {
+      "sn_or_nirnaya_number": "१२",
+      "raw_description": "iv. बुद्धचौकबाट सिलिव्रसन आउने मार्ग मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "बुद्धचौकबाट सिलिव्रसन आउने मार्ग मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          8
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1075000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-069",
+    "tracking": {
+      "sn_or_nirnaya_number": "१२",
+      "raw_description": "v. ऊँ चोक, शिव चोक, किरात चोक मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "ऊँ चोक, शिव चोक, किरात चोक मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          8
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 950000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-070",
+    "tracking": {
+      "sn_or_nirnaya_number": "१२",
+      "raw_description": "vi. आर्दश नगर विनायक वस्ती (नागरिक साकोस) का शाखा बाटो मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "आर्दश नगर विनायक वस्ती (नागरिक साकोस) का शाखा बाटो मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          8
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1015000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-071",
+    "tracking": {
+      "sn_or_nirnaya_number": "१२",
+      "raw_description": "vii. तेज विनायक गेट देखि अधिकारी गाँउ मूलपानी ६ जाने मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "तेज विनायक गेट देखि अधिकारी गाँउ मूलपानी ६ जाने मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          8
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 950000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-072",
+    "tracking": {
+      "sn_or_nirnaya_number": "१२",
+      "raw_description": "viii. चावपको बाटोदेखि फिक्कल हुँदै अमरसिंह चोक सम्मको मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "चावपको बाटोदेखि फिक्कल हुँदै अमरसिंह चोक सम्मको मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          8
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1075000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-073",
+    "tracking": {
+      "sn_or_nirnaya_number": "१२",
+      "raw_description": "ix. ढुङ्गेधारा आनन्द नगरका भित्री सडक ४ मिटरका मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "ढुङ्गेधारा आनन्द नगरका भित्री सडक ४ मिटरका मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          8
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1115000
+      },
+      "rates_by_width": {
+        "below_4m": 1115000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-074",
+    "tracking": {
+      "sn_or_nirnaya_number": "१२",
+      "raw_description": "x. थामथली देखि फिक्कल जाने मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "थामथली देखि फिक्कल जाने मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          8
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 900000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-075",
+    "tracking": {
+      "sn_or_nirnaya_number": "१२",
+      "raw_description": "xi. तेज विनायक चोक देखि मदन आश्रित प्रतिष्ठान हुदै एयरपोर्ट जाने मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "तेज विनायक चोक देखि मदन आश्रित प्रतिष्ठान हुदै एयरपोर्ट जाने मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          8
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1400000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-076",
+    "tracking": {
+      "sn_or_nirnaya_number": "१२",
+      "raw_description": "xii. विधा विकास-सुशान्त मार्ग तथा चिप्लेगौडा जाने भित्री मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "विधा विकास-सुशान्त मार्ग तथा चिप्लेगौडा जाने भित्री मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          8
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 900000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-077",
+    "tracking": {
+      "sn_or_nirnaya_number": "१२",
+      "raw_description": "xiii. साविक १ को भित्री मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "साविक १ को भित्री मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          8
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 900000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-078",
+    "tracking": {
+      "sn_or_nirnaya_number": "१२",
+      "raw_description": "xiv. रडार वडा ८ एयरपोर्ट मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "रडार वडा ८ एयरपोर्ट मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          8
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1520000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-079",
+    "tracking": {
+      "sn_or_nirnaya_number": "१२",
+      "raw_description": "xv. चाँपाबोट देखि तेज विनायक मन्दिर सम्मको मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "चाँपाबोट देखि तेज विनायक मन्दिर सम्मको मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          8
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 900000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-080",
+    "tracking": {
+      "sn_or_nirnaya_number": "१२",
+      "raw_description": "xvi. विरभद्र-नवतमधाम मार्गसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "विरभद्र-नवतमधाम मार्ग",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          8
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1015000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-081",
+    "tracking": {
+      "sn_or_nirnaya_number": "१२",
+      "raw_description": "xvii. गौरीनाथ चौक देखि अधिकारी टोल जाने मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "गौरीनाथ चौक देखि अधिकारी टोल जाने मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          8
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1115000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-082",
+    "tracking": {
+      "sn_or_nirnaya_number": "१२",
+      "raw_description": "xviii. कागेश्वरी मनोहरा ८ का भित्री कच्ची सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          8
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": true,
+      "rates_by_surface": {
+        "kachchi_gravel": 900000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-083",
+    "tracking": {
+      "sn_or_nirnaya_number": "१२",
+      "raw_description": "xix. कागेश्वरी मनोहरा ८ का गोरेटो बाटोसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          8
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": true,
+      "rates_by_surface": {
+        "goreto_road": 575000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-084",
+    "tracking": {
+      "sn_or_nirnaya_number": "१२",
+      "raw_description": "xx. बाटो नभएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          8
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": true,
+      "rates_by_surface": {
+        "no_road": 400000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-085",
+    "tracking": {
+      "sn_or_nirnaya_number": "१३",
+      "raw_description": "i. खहरे वीरेन्द्रचोक मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "खहरे वीरेन्द्रचोक मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1900000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-086",
+    "tracking": {
+      "sn_or_nirnaya_number": "१३",
+      "raw_description": "ii. खहरे वडा कार्यालय महान्टार मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "खहरे वडा कार्यालय महान्टार मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1775000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-087",
+    "tracking": {
+      "sn_or_nirnaya_number": "१३",
+      "raw_description": "iii. खहरे प्याडर मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "खहरे प्याडर मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1775000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-088",
+    "tracking": {
+      "sn_or_nirnaya_number": "१३",
+      "raw_description": "iv. नीलगिरी सनसिटी मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "नीलगिरी सनसिटी मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1900000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-089",
+    "tracking": {
+      "sn_or_nirnaya_number": "१३",
+      "raw_description": "v. महान्टार तेजविनायक मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "महान्टार तेजविनायक मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1775000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-090",
+    "tracking": {
+      "sn_or_nirnaya_number": "१३",
+      "raw_description": "vi. गान्धीचौकी मनहरा मार्ग मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "गान्धीचौकी मनहरा मार्ग मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1775000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-091",
+    "tracking": {
+      "sn_or_nirnaya_number": "१३",
+      "raw_description": "vii. सहायक पक्की मोटरबाटो सँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": true,
+      "rates_by_surface": {
+        "auxiliary_pitch": 1015000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-092",
+    "tracking": {
+      "sn_or_nirnaya_number": "१३",
+      "raw_description": "viii. कच्ची मोटर बाटो सँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora"
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": true,
+      "rates_by_surface": {
+        "kachchi_gravel": 775000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-001",
+    "tracking": {
+      "sn_or_nirnaya_number": "i",
+      "raw_description": "i. पेप्सी ब्रम्हखेल मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "पेप्सी ब्रम्हखेल मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          9
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 2300000,
+        "pitch_road": 1015000,
+        "kachchi_gravel": 760000,
+        "goreto_road": 510000,
+        "no_road": 380000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-002",
+    "tracking": {
+      "sn_or_nirnaya_number": "ii",
+      "raw_description": "ii. माहान्टार तेजविनायक बाबाचोक चाँगु पुल सम्म मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "माहान्टार तेजविनायक बाबाचोक चाँगु पुल सम्म मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          9
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1150000,
+        "pitch_road": 1015000,
+        "kachchi_gravel": 760000,
+        "goreto_road": 510000,
+        "no_road": 380000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-003",
+    "tracking": {
+      "sn_or_nirnaya_number": "iii",
+      "raw_description": "iii. बोडे नर्लिङ मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "बोडे नर्लिङ मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          9
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1400000,
+        "pitch_road": 1015000,
+        "kachchi_gravel": 760000,
+        "goreto_road": 510000,
+        "no_road": 380000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-004",
+    "tracking": {
+      "sn_or_nirnaya_number": "iv",
+      "raw_description": "iv. खहरे वीरेन्द्र चोक मूलपानी सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "खहरे वीरेन्द्र चोक मूलपानी सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          9
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1650000,
+        "pitch_road": 1015000,
+        "kachchi_gravel": 760000,
+        "goreto_road": 510000,
+        "no_road": 380000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-005",
+    "tracking": {
+      "sn_or_nirnaya_number": "v",
+      "raw_description": "v. कागेश्वरी मनोहरा वडा नं ९ कार्यालय हुँदै वीरेन्द्र चोक प्रहरी कार्यालयसम्म मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "कागेश्वरी मनोहरा वडा नं ९ कार्यालय हुँदै वीरेन्द्र चोक प्रहरी कार्यालयसम्म मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          9
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1650000,
+        "pitch_road": 1015000,
+        "kachchi_gravel": 760000,
+        "goreto_road": 510000,
+        "no_road": 380000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-006",
+    "tracking": {
+      "sn_or_nirnaya_number": "vi",
+      "raw_description": "vi. गान्धी फोर्सपार्क तेजविनायक मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "गान्धी फोर्सपार्क तेजविनायक मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          9
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1650000,
+        "pitch_road": 1015000,
+        "kachchi_gravel": 760000,
+        "goreto_road": 510000,
+        "no_road": 380000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-007",
+    "tracking": {
+      "sn_or_nirnaya_number": "vii",
+      "raw_description": "vii. थापा चोक तेजविनायक मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "थापा चोक तेजविनायक मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          9
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1015000,
+        "pitch_road": 1015000,
+        "kachchi_gravel": 760000,
+        "goreto_road": 510000,
+        "no_road": 380000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-008",
+    "tracking": {
+      "sn_or_nirnaya_number": "viii",
+      "raw_description": "viii. हरहर महादेव फोर्सपार्क तेज विनायक मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "हरहर महादेव फोर्सपार्क तेज विनायक मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          9
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1350000,
+        "pitch_road": 1015000,
+        "kachchi_gravel": 760000,
+        "goreto_road": 510000,
+        "no_road": 380000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-009",
+    "tracking": {
+      "sn_or_nirnaya_number": "ix",
+      "raw_description": "ix. बजरङ्गवली चोक फोर्सपार्क सम्म मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "बजरङ्गवली चोक फोर्सपार्क सम्म मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          9
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1150000,
+        "pitch_road": 1015000,
+        "kachchi_gravel": 760000,
+        "goreto_road": 510000,
+        "no_road": 380000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-010",
+    "tracking": {
+      "sn_or_nirnaya_number": "x",
+      "raw_description": "x. हजुरको धारा गणेश स्थान मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "हजुरको धारा गणेश स्थान मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          9
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1150000,
+        "pitch_road": 1015000,
+        "kachchi_gravel": 760000,
+        "goreto_road": 510000,
+        "no_road": 380000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-011",
+    "tracking": {
+      "sn_or_nirnaya_number": "xi",
+      "raw_description": "xi. अम्मरसिहंचोक (वडा कार्यालय) चापाबोट मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "अम्मरसिहंचोक (वडा कार्यालय) चापाबोट मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          9
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1650000,
+        "pitch_road": 1015000,
+        "kachchi_gravel": 760000,
+        "goreto_road": 510000,
+        "no_road": 380000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-012",
+    "tracking": {
+      "sn_or_nirnaya_number": "xii",
+      "raw_description": "xii. राधाकृष्ण मन्दिर चापाबोट मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "राधाकृष्ण मन्दिर चापाबोट मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          9
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1350000,
+        "pitch_road": 1015000,
+        "kachchi_gravel": 760000,
+        "goreto_road": 510000,
+        "no_road": 380000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-013",
+    "tracking": {
+      "sn_or_nirnaya_number": "xiii",
+      "raw_description": "xiii. लक्ष्मीनारायण चोक पिपलबोट राधाकृष्ण मन्दिर मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "लक्ष्मीनारायण चोक पिपलबोट राधाकृष्ण मन्दिर मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          9
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1015000,
+        "pitch_road": 1015000,
+        "kachchi_gravel": 760000,
+        "goreto_road": 510000,
+        "no_road": 380000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-014",
+    "tracking": {
+      "sn_or_nirnaya_number": "xiv",
+      "raw_description": "xiv. पुर्ण विनायक हजुरको धारा मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "पुर्ण विनायक हजुरको धारा मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          9
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1350000,
+        "pitch_road": 1015000,
+        "kachchi_gravel": 760000,
+        "goreto_road": 510000,
+        "no_road": 380000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-015",
+    "tracking": {
+      "sn_or_nirnaya_number": "xv",
+      "raw_description": "xv. अम्मरसिहंचोक (वडा कार्यालय) बाट दक्षीण बोडे जाने मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "अम्मरसिहंचोक (वडा कार्यालय) बाट दक्षीण बोडे जाने मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          9
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1650000,
+        "pitch_road": 1015000,
+        "kachchi_gravel": 760000,
+        "goreto_road": 510000,
+        "no_road": 380000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-016",
+    "tracking": {
+      "sn_or_nirnaya_number": "xvi",
+      "raw_description": "xvi. बाल गिताञ्जली स्कुल देखि चालिसे दोबाटोल हुँदै पेप्सी ब्रम्हखेल मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "बाल गिताञ्जली स्कुल देखि चालिसे दोबाटोल हुँदै पेप्सी ब्रम्हखेल मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          9
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1650000,
+        "pitch_road": 1015000,
+        "kachchi_gravel": 760000,
+        "goreto_road": 510000,
+        "no_road": 380000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-017",
+    "tracking": {
+      "sn_or_nirnaya_number": "१२-i",
+      "raw_description": "१२ i. वडा नं ९ सिमाना देखि तेज विनायक हुँदै गौरीनाथ मन्दिर मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "वडा नं ९ सिमाना देखि तेज विनायक हुँदै गौरीनाथ मन्दिर मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          8
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1775000,
+        "kachchi_gravel": 900000,
+        "goreto_road": 575000,
+        "no_road": 400000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-018",
+    "tracking": {
+      "sn_or_nirnaya_number": "१२-ii",
+      "raw_description": "१२ ii. वागमती कोरिडोरदेखि मदन आश्रीत प्रतिष्ठान मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "वागमती कोरिडोरदेखि मदन आश्रीत प्रतिष्ठान मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          8
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1265000,
+        "kachchi_gravel": 900000,
+        "goreto_road": 575000,
+        "no_road": 400000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-019",
+    "tracking": {
+      "sn_or_nirnaya_number": "१२-iii",
+      "raw_description": "१२ iii. वागमती कोरिडोरको मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "वागमती कोरिडोरको मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          8
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 2025000,
+        "kachchi_gravel": 900000,
+        "goreto_road": 575000,
+        "no_road": 400000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-020",
+    "tracking": {
+      "sn_or_nirnaya_number": "१२-iv",
+      "raw_description": "१२ iv. बुद्धचौकबाट सिलिव्रसन आउने मार्ग मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "बुद्धचौकबाट सिलिव्रसन आउने मार्ग मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          8
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1075000,
+        "kachchi_gravel": 900000,
+        "goreto_road": 575000,
+        "no_road": 400000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-021",
+    "tracking": {
+      "sn_or_nirnaya_number": "१२-v",
+      "raw_description": "१२ v. ऊँ चोक, शिव चोक, किरात चोक मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "ऊँ चोक, शिव चोक, किरात चोक मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          8
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 950000,
+        "kachchi_gravel": 900000,
+        "goreto_road": 575000,
+        "no_road": 400000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-022",
+    "tracking": {
+      "sn_or_nirnaya_number": "१२-vi",
+      "raw_description": "१२ vi. आर्दश नगर विनायक वस्ती (नागरिक साकोस) का शाखा बाटो मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "आर्दश नगर विनायक वस्ती (नागरिक साकोस) का शाखा बाटो मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          8
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1015000,
+        "kachchi_gravel": 900000,
+        "goreto_road": 575000,
+        "no_road": 400000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-023",
+    "tracking": {
+      "sn_or_nirnaya_number": "१२-vii",
+      "raw_description": "१२ vii. तेज विनायक गेट देखि अधिकारी गाँउ मूलपानी ६ जाने मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "तेज विनायक गेट देखि अधिकारी गाँउ मूलपानी ६ जाने मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          8
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 950000,
+        "kachchi_gravel": 900000,
+        "goreto_road": 575000,
+        "no_road": 400000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-024",
+    "tracking": {
+      "sn_or_nirnaya_number": "१२-viii",
+      "raw_description": "१२ viii. चावपको बाटोदेखि फिक्कल हुँदै अमरसिंह चोक सम्मको मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "चावपको बाटोदेखि फिक्कल हुँदै अमरसिंह चोक सम्मको मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          8
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1075000,
+        "kachchi_gravel": 900000,
+        "goreto_road": 575000,
+        "no_road": 400000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-025",
+    "tracking": {
+      "sn_or_nirnaya_number": "१२-ix",
+      "raw_description": "१२ ix. ढुङ्गेधारा आनन्द नगरका भित्री सडक ४ मिटरका मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "ढुङ्गेधारा आनन्द नगरका भित्री सडक ४ मिटरका मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          8
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1115000,
+        "kachchi_gravel": 900000,
+        "goreto_road": 575000,
+        "no_road": 400000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-026",
+    "tracking": {
+      "sn_or_nirnaya_number": "१२-x",
+      "raw_description": "१२ x. थामथली देखि फिक्कल जाने मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "थामथली देखि फिक्कल जाने मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          8
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 900000,
+        "kachchi_gravel": 900000,
+        "goreto_road": 575000,
+        "no_road": 400000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-027",
+    "tracking": {
+      "sn_or_nirnaya_number": "१२-xi",
+      "raw_description": "१२ xi. तेज विनायक चोक देखि मदन आश्रित प्रतिष्ठान हुदै एयरपोर्ट जाने मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "तेज विनायक चोक देखि मदन आश्रित प्रतिष्ठान हुदै एयरपोर्ट जाने मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          8
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1400000,
+        "kachchi_gravel": 900000,
+        "goreto_road": 575000,
+        "no_road": 400000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-028",
+    "tracking": {
+      "sn_or_nirnaya_number": "१२-xii",
+      "raw_description": "१२ xii. विधा विकास-सुशान्त मार्ग तथा चिप्लेगौडा जाने भित्री मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "विधा विकास-सुशान्त मार्ग तथा चिप्लेगौडा जाने भित्री मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          8
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 900000,
+        "kachchi_gravel": 900000,
+        "goreto_road": 575000,
+        "no_road": 400000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-029",
+    "tracking": {
+      "sn_or_nirnaya_number": "१२-xiii",
+      "raw_description": "१२ xiii. साविक १ को भित्री मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "साविक १ को भित्री मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          8
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 900000,
+        "kachchi_gravel": 900000,
+        "goreto_road": 575000,
+        "no_road": 400000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-030",
+    "tracking": {
+      "sn_or_nirnaya_number": "१२-xiv",
+      "raw_description": "१२ xiv. रडार वडा ८ एयरपोर्ट मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "रडार वडा ८ एयरपोर्ट मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          8
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1520000,
+        "kachchi_gravel": 900000,
+        "goreto_road": 575000,
+        "no_road": 400000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-031",
+    "tracking": {
+      "sn_or_nirnaya_number": "१२-xv",
+      "raw_description": "१२ xv. चाँपाबोट देखि तेज विनायक मन्दिर सम्मको मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "चाँपाबोट देखि तेज विनायक मन्दिर सम्मको मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          8
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 900000,
+        "kachchi_gravel": 900000,
+        "goreto_road": 575000,
+        "no_road": 400000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-032",
+    "tracking": {
+      "sn_or_nirnaya_number": "१२-xvi",
+      "raw_description": "१२ xvi. विरभद्र-नवतमधाम मार्गसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "विरभद्र-नवतमधाम मार्ग",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          8
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1015000,
+        "kachchi_gravel": 900000,
+        "goreto_road": 575000,
+        "no_road": 400000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-033",
+    "tracking": {
+      "sn_or_nirnaya_number": "१२-xvii",
+      "raw_description": "१२ xvii. गौरीनाथ चौक देखि अधिकारी टोल जाने मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "गौरीनाथ चौक देखि अधिकारी टोल जाने मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          8
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1115000,
+        "kachchi_gravel": 900000,
+        "goreto_road": 575000,
+        "no_road": 400000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-034",
+    "tracking": {
+      "sn_or_nirnaya_number": "१३-i",
+      "raw_description": "१३ i. खहरे वीरेन्द्रचोक मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "खहरे वीरेन्द्रचोक मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          9
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1900000,
+        "auxiliary_pitch": 1015000,
+        "kachchi_gravel": 775000,
+        "goreto_road": 510000,
+        "no_road": 400000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-035",
+    "tracking": {
+      "sn_or_nirnaya_number": "१३-ii",
+      "raw_description": "१३ ii. खहरे वडा कार्यालय महान्टार मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "खहरे वडा कार्यालय महान्टार मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          9
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1775000,
+        "auxiliary_pitch": 1015000,
+        "kachchi_gravel": 775000,
+        "goreto_road": 510000,
+        "no_road": 400000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-036",
+    "tracking": {
+      "sn_or_nirnaya_number": "१३-iii",
+      "raw_description": "१३ iii. खहरे प्याडर मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "खहरे प्याडर मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          9
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1775000,
+        "auxiliary_pitch": 1015000,
+        "kachchi_gravel": 775000,
+        "goreto_road": 510000,
+        "no_road": 400000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-037",
+    "tracking": {
+      "sn_or_nirnaya_number": "१३-iv",
+      "raw_description": "१३ iv. नीलगिरी सनसिटी मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "नीलगिरी सनसिटी मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          9
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1900000,
+        "auxiliary_pitch": 1015000,
+        "kachchi_gravel": 775000,
+        "goreto_road": 510000,
+        "no_road": 400000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-038",
+    "tracking": {
+      "sn_or_nirnaya_number": "१३-v",
+      "raw_description": "१३ v. महान्टार तेजविनायक मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "महान्टार तेजविनायक मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          9
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1775000,
+        "auxiliary_pitch": 1015000,
+        "kachchi_gravel": 775000,
+        "goreto_road": 510000,
+        "no_road": 400000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-039",
+    "tracking": {
+      "sn_or_nirnaya_number": "१३-vi",
+      "raw_description": "१३ vi. गान्धीचौकी मनहरा मार्ग मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "गान्धीचौकी मनहरा मार्ग मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          9
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1775000,
+        "auxiliary_pitch": 1015000,
+        "kachchi_gravel": 775000,
+        "goreto_road": 510000,
+        "no_road": 400000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-040",
+    "tracking": {
+      "sn_or_nirnaya_number": "१३-xi",
+      "raw_description": "१३ xi. वडा कार्यालय वीरेन्द्रचोक प्रहरी प्रभाग काँडाघारी मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "वडा कार्यालय वीरेन्द्रचोक प्रहरी प्रभाग काँडाघारी मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          9
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1775000,
+        "auxiliary_pitch": 1015000,
+        "kachchi_gravel": 775000,
+        "goreto_road": 510000,
+        "no_road": 400000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-041",
+    "tracking": {
+      "sn_or_nirnaya_number": "१३-xii",
+      "raw_description": "१३ xii. वीरेन्द्र चोक मूलपानी मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "वीरेन्द्र चोक मूलपानी मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kageshwori Manahora",
+        "current_wards": [
+          9
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1775000,
+        "auxiliary_pitch": 1015000,
+        "kachchi_gravel": 775000,
+        "goreto_road": 510000,
+        "no_road": 400000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-042",
+    "tracking": {
+      "sn_or_nirnaya_number": "१४-(क)",
+      "raw_description": "१४ (क) चक्रपथसंग जोडिएका गौशालादेखि धोबीखोलासम्मका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "चक्रपथसंग जोडिएका गौशालादेखि धोबीखोलासम्म",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 5700000
+      },
+      "rates_by_width": {
+        "below_4m": 1520000,
+        "above_8m": 2530000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-043",
+    "tracking": {
+      "sn_or_nirnaya_number": "१४-(ख)",
+      "raw_description": "१४ (ख) मित्रपार्कदेखि कालोपुल हुँदै मालपोत कार्यालय डिल्लीबजारको सिमानासम्म मूलसडकसंग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "मित्रपार्कदेखि कालोपुल हुँदै मालपोत कार्यालय डिल्लीबजारको सिमानासम्म मूलसडक",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 5060000
+      },
+      "rates_by_width": {
+        "below_4m": 1520000,
+        "above_8m": 2530000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-044",
+    "tracking": {
+      "sn_or_nirnaya_number": "१४-(ग)",
+      "raw_description": "१४ (ग) गौशाला चोकदेखि रातोपुलसम्म मूलसडसँग जोडिएका जग्गााहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "गौशाला चोकदेखि रातोपुलसम्म मूलसडक",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 5060000
+      },
+      "rates_by_width": {
+        "below_4m": 1520000,
+        "above_8m": 2530000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-045",
+    "tracking": {
+      "sn_or_nirnaya_number": "१४-(घ)",
+      "raw_description": "१४ (घ) चावहिल चोकदेखि पासाङ ल्हामू चोकसम्म मूलसडकसम्म जोडिएका जग्गाहरु ।"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "चावहिल चोकदेखि पासाङ ल्हामू चोकसम्म मूलसडक",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 5060000
+      },
+      "rates_by_width": {
+        "below_4m": 1520000,
+        "above_8m": 2530000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-046",
+    "tracking": {
+      "sn_or_nirnaya_number": "१४-(ङ)",
+      "raw_description": "१४ (ङ) पासाङल्हामू चोकदेखि जोरपाटी गा.वि.स सिमानासम्म मूलसडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "पासाङल्हामू चोकदेखि जोरपाटी गा.वि.स सिमानासम्म मूलसडक",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 5060000
+      },
+      "rates_by_width": {
+        "below_4m": 1520000,
+        "above_8m": 2530000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-047",
+    "tracking": {
+      "sn_or_nirnaya_number": "१४-(च)",
+      "raw_description": "१४ (च) गोपीकृष्ण सिनेमा हल नजिक चक्रपथ ट्रयाकबाट उक्त हल हुदै शान्ति गोरेटोबाट झर्ने बाटो मिसिएको ठाउं हुदै पुलिस वाँयाबाट कपन जाने बाटो र दाँया महाकाल पानी ट्याङकीतर्फ निस्कने र महाकालबाट कपन गा.वि.स. भवनतर्फ जाने र बेख जाने बाटोको कपन गा.वि.स.को सिमानासम्मको सडकसंग जोडिएका दाँयाबाँया र गोपीकृष्ण नगर जाने र चक्रपथको ट्रयाकबाट सुरु भई सो देखि गोपीकृष्ण नगर एकीकरण आयोजनाको र वडा नं. ६ तर्फको साततले घरसम्म, कपन बेख जाने बाटोसम्म, कपन गा.वि.स. भवन जाने मूलबाटो र महांकालसम्मको र सो भित्र पर्ने जग्गाहरुको"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "गोपीकृष्ण सिनेमा हल नजिक चक्रपथ ट्रयाकबाट कपन गा.वि.स. सिमानासम्म",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 3550000
+      },
+      "rates_by_width": {
+        "below_4m": 1520000,
+        "above_8m": 2530000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-048",
+    "tracking": {
+      "sn_or_nirnaya_number": "१४-(छ)",
+      "raw_description": "१४ (छ) मित्रपार्कदेखि गौरीघाट चोकसम्म मूल सडकसंग जोडिएका, मित्रपार्कदेखि गौरीघाट चोकसम्म पर्ने जग्गाहरुको"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "मित्रपार्कदेखि गौरीघाट चोकसम्म मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 3300000
+      },
+      "rates_by_width": {
+        "below_4m": 1520000,
+        "above_8m": 2530000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-049",
+    "tracking": {
+      "sn_or_nirnaya_number": "१४-(ज)",
+      "raw_description": "१४ (ज) चाबहिल चोकको पिपलबोट हुदै गौरीघाट चोकसम्म जोडिएका दायाँबायाँको जग्गाहरु पर्ने जग्गाहरुको"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "चाबहिल चोकको पिपलबोट हुदै गौरीघाट चोकसम्म",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 2530000
+      },
+      "rates_by_width": {
+        "below_4m": 1520000,
+        "above_8m": 2530000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-050",
+    "tracking": {
+      "sn_or_nirnaya_number": "१४-(झ)",
+      "raw_description": "१४ (झ) चुच्चेपाटी चोकदेखि महाकालको पिपलबोट महाकाल स्थानसम्म मूलसडकसंग जोडिएका दायाँ वायाँ पर्ने जग्गाहरुको"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "चुच्चेपाटी चोकदेखि महाकालको पिपलबोट महाकाल स्थानसम्म मूलसडक",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 2530000
+      },
+      "rates_by_width": {
+        "below_4m": 1520000,
+        "above_8m": 2530000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-051",
+    "tracking": {
+      "sn_or_nirnaya_number": "१४-(ञ)",
+      "raw_description": "१४ (ञ) महाकालस्थानदेखि जोरपाटी गा.वि.स. सिमानासम्मको मूल सडकको दाँया बाँया, महाकाल स्थानदेखि आरुबारी जोरपाटी सिमानासम्म पर्ने जग्गाहरुको"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "महाकालस्थानदेखि जोरपाटी गा.वि.स. सिमानासम्मको मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 2530000
+      },
+      "rates_by_width": {
+        "below_4m": 1520000,
+        "above_8m": 2530000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-052",
+    "tracking": {
+      "sn_or_nirnaya_number": "१४-(ट)",
+      "raw_description": "१४ (ट) चाबहिल चोकदेखि गणेशस्थान हुँदै भत्केको पुलसम्मको दाँया बाँया र चाबहिल चोक हुँदै सिफलचौरसम्म जग्गाहरुको"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "चाबहिल चोकदेखि गणेशस्थान हुँदै भत्केको पुलसम्म र सिफलचौरसम्म",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 3300000
+      },
+      "rates_by_width": {
+        "below_4m": 1520000,
+        "above_8m": 2530000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-053",
+    "tracking": {
+      "sn_or_nirnaya_number": "१४-(ठ)",
+      "raw_description": "१४ (ठ) कालोपुलदेखि गौशालातर्फ आउने बाटोले छोएको दायांबायां जग्गाहरुको"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "कालोपुलदेखि गौशालातर्फ आउने बाटो",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 2800000
+      },
+      "rates_by_width": {
+        "below_4m": 1520000,
+        "above_8m": 2530000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-054",
+    "tracking": {
+      "sn_or_nirnaya_number": "१४-(ड)",
+      "raw_description": "१४ (ड) बौद्ध स्तुपदेखि उत्तरतर्फ महेन्द्र बौद्ध मा.वि. हुँदै तिनचूले तर्फ निस्कने बाटो र रामहिटी चोकबाट जोरपाटी गा.वि.स. तर्फको मूल सडक निस्कने पिच सडकसंग जोडिएका दाँया बाँया, बौद्ध स्तुपा, स्तुपा हूदै तिनचूले र रामहिटी चोक नजिकदेखि रामहिटीबाट जोरपाटी मूल बाटोसम्म निस्कने बाटोको जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "बौद्ध स्तुपदेखि तिनचूले र रामहिटी चोकबाट जोरपाटी मूल बाटो",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 3036000
+      },
+      "rates_by_width": {
+        "below_4m": 1520000,
+        "above_8m": 2530000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-055",
+    "tracking": {
+      "sn_or_nirnaya_number": "१४-(ढ,ण,त)",
+      "raw_description": "१४ (ढ) गोपीकृष्ण नगर जग्गा एकीकरण आयोजना भित्रको जग्गाको आठ मिटर बाटोसंग जोडिएको दाँया बाँयाका जग्गाहरु, (ण) ऐ.ऐ. को ४ मिटर बाटोसंग जोडिएको दाँया बाँयाका जग्गाहरु, (त) ऐ.ऐ. को ६ मिटर बाटोसंग जोडिएको दाँया बाँयाका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "गोपीकृष्ण नगर जग्गा एकीकरण आयोजना",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_width": {
+        "above_8m": 2530000,
+        "6_to_8m": 2500000,
+        "below_4m": 1900000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-056",
+    "tracking": {
+      "sn_or_nirnaya_number": "१४-(थ)",
+      "raw_description": "१४ (थ) गौरीघाट चोकदेखि पूर्वतर्फ बागमती ढलले निर्माण गरेको बागमती किनाराको सडक हुँदै जोरपाटी गा.वि.स.को सिमानासम्म र सो बीचमा पर्ने जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "गौरीघाट चोकदेखि बागमती किनाराको सडक हुँदै जोरपाटी गा.वि.स. सिमानासम्म",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 2530000
+      },
+      "rates_by_width": {
+        "below_4m": 1520000,
+        "above_8m": 2530000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-057",
+    "tracking": {
+      "sn_or_nirnaya_number": "१४-(द)",
+      "raw_description": "१४ (द) गौरीघाट चोकदेखि टुसाल निस्कने र गौरीघाट चोकबाट बौद्धसम्म जाने मूलसडकसंग जोडिएका जग्गा र गौरीघाटदेखि बौद्ध मूल सडक निस्कने (चोक) जग्गाहरु र सो बीचमा पर्ने जग्गाहरुको"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "गौरीघाट चोकदेखि टुसाल र बौद्धसम्म जाने मूलसडक",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 2530000
+      },
+      "rates_by_width": {
+        "below_4m": 1520000,
+        "above_8m": 2530000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-058",
+    "tracking": {
+      "sn_or_nirnaya_number": "१४-(थ)",
+      "raw_description": "१४ (थ) भत्केको पुल हुँदै कालो पुलसम्मको पिच सडकसंग जोडिएका र सो बीचमा पर्ने जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "भत्केको पुल हुँदै कालो पुलसम्मको पिच सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 3300000
+      },
+      "rates_by_width": {
+        "below_4m": 1520000,
+        "above_8m": 2530000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-059",
+    "tracking": {
+      "sn_or_nirnaya_number": "१४-(न)",
+      "raw_description": "१४ (न) कालोपुल हुँदै मित्रपार्क चोक दूरसञ्चार पछाडिको मूलसडक निस्किने बाटो तथा कालोपुल हूदै चाबहिल गणेशस्थान निस्किने बाटोसंग जोडिएका दायाँबायाँ र मित्रपार्क चोक हुँदै दूरसञ्चार पछाडि मूलसडक निस्कने बाटोसम्मको दाँया बाँयाका जग्गा र सो बीचमा पर्ने जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "कालोपुल हुँदै मित्रपार्क चोक र चाबहिल गणेशस्थान निस्किने बाटो",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 3300000
+      },
+      "rates_by_width": {
+        "below_4m": 1520000,
+        "above_8m": 2530000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-060",
+    "tracking": {
+      "sn_or_nirnaya_number": "१४-(प)",
+      "raw_description": "१४ (प) गणेशस्थान तरकारी बजारबाट गंगाहिटी हुँदै चक्रपथ निस्कने बाटोको दाँया बाँया र चक्रपथ निस्कने चोकसम्मको र सो बीचमा दाँया बाँयाका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "गणेशस्थान तरकारी बजारबाट गंगाहिटी हुँदै चक्रपथ निस्कने बाटो",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 2800000
+      },
+      "rates_by_width": {
+        "below_4m": 1520000,
+        "above_8m": 2530000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-061",
+    "tracking": {
+      "sn_or_nirnaya_number": "१४-(फ)",
+      "raw_description": "१४ (फ) बौद्ध स्तुपा परिसरसंग जोडिएको वरिपरिका कित्ता जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "landmark",
+      "route_description_np": "बौद्ध स्तुपा परिसर",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 4450000
+      },
+      "rates_by_width": {
+        "below_4m": 1520000,
+        "above_8m": 2530000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-062",
+    "tracking": {
+      "sn_or_nirnaya_number": "१५",
+      "raw_description": "१५ नगर विकासबाट वितरण गरिएका घडेरी जग्गा"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "नगर विकासबाट वितरण गरिएका घडेरी जग्गा",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_width": {
+        "above_8m": 3036000,
+        "6_to_8m": 2500000,
+        "4_to_6m": 2150000,
+        "below_4m": 1900000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-063",
+    "tracking": {
+      "sn_or_nirnaya_number": "१५-ङ",
+      "raw_description": "१५ ङ) वडा नं. ७ को हकमा धोवीखोला कोरिडोर सडकसँग जोडिएका जग्गा"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "वडा नं. ७ धोवीखोला कोरिडोर सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 3300000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-064",
+    "tracking": {
+      "sn_or_nirnaya_number": "१६",
+      "raw_description": "१६ च) अन्य ८ मिटर भन्दा ठुलो सडकले छोएका जग्गा, सरस्वतीनगर मूलसडक दायाँबायाँका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "सरस्वतीनगर मूलसडक र अन्य ८ मिटर भन्दा ठुलो सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": false,
+      "rates_by_width": {
+        "above_8m": 3036000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-065",
+    "tracking": {
+      "sn_or_nirnaya_number": "१७",
+      "raw_description": "१७ सि.नं. १४.१५,१६ वाहेक अन्य क्षेत्रका कच्ची सडक"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "route_description_np": "अन्य क्षेत्रका कच्ची सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": true,
+      "rates_by_surface": {
+        "kachchi_gravel": 1265000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-066",
+    "tracking": {
+      "sn_or_nirnaya_number": "१८",
+      "raw_description": "१८ गोरेटो बाटो"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "route_description_np": "गोरेटो बाटो",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": true,
+      "rates_by_surface": {
+        "goreto_road": 1015000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-067",
+    "tracking": {
+      "sn_or_nirnaya_number": "१९",
+      "raw_description": "१९ बाटो नभएका जग्गा"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "route_description_np": "बाटो नभएका जग्गा",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "aana",
+      "is_default_rate": true,
+      "rates_by_surface": {
+        "no_road": 760000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-001",
+    "tracking": {
+      "sn_or_nirnaya_number": "ix",
+      "raw_description": "ix. गोरेटो बाटो सँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "sq_meter",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "goreto_road": 510000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-002",
+    "tracking": {
+      "sn_or_nirnaya_number": "x",
+      "raw_description": "x. बाटो नभएको जग्गाको"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "sq_meter",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "no_road": 400000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-003",
+    "tracking": {
+      "sn_or_nirnaya_number": "xi",
+      "raw_description": "xi. वडा कार्यालय वीरेन्द्रचोक प्रहरी प्रभाग काँडाघारी मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "वडा कार्यालय वीरेन्द्रचोक प्रहरी प्रभाग काँडाघारी मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "sq_meter",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1775000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-004",
+    "tracking": {
+      "sn_or_nirnaya_number": "xii",
+      "raw_description": "xii. वीरेन्द्र चोक मूलपानी मूल सडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "वीरेन्द्र चोक मूलपानी मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "sq_meter",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 1775000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-005",
+    "tracking": {
+      "sn_or_nirnaya_number": "१४ (क)",
+      "raw_description": "१४ (क) चक्रपथसंग जोडिएका गौशालादेखि धोबीखोलासम्मका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "चक्रपथसंग जोडिएका गौशालादेखि धोबीखोलासम्म",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "sq_meter",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 5700000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-006",
+    "tracking": {
+      "sn_or_nirnaya_number": "१४ (ख)",
+      "raw_description": "१४ (ख) मित्रपार्कदेखि कालोपुल हुँदै मालपोत कार्यालय डिल्लीबजारको सिमानासम्म मूलसडकसंग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "मित्रपार्कदेखि कालोपुल हुँदै मालपोत कार्यालय डिल्लीबजारको सिमानासम्म मूलसडक",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "sq_meter",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 5060000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-007",
+    "tracking": {
+      "sn_or_nirnaya_number": "१४ (ग)",
+      "raw_description": "१४ (ग) गौशाला चोकदेखि रातोपुलसम्म मूलसडसँग जोडिएका जग्गााहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "गौशाला चोकदेखि रातोपुलसम्म मूलसडक",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "sq_meter",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 5060000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-008",
+    "tracking": {
+      "sn_or_nirnaya_number": "१४ (घ)",
+      "raw_description": "१४ (घ) चावहिल चोकदेखि पासाङ ल्हामू चोकसम्म मूलसडकसम्म जोडिएका जग्गाहरु ।"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "चावहिल चोकदेखि पासाङ ल्हामू चोकसम्म मूलसडक",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "sq_meter",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 5060000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-009",
+    "tracking": {
+      "sn_or_nirnaya_number": "१४ (ङ)",
+      "raw_description": "१४ (ङ) पासाङल्हामू चोकदेखि जोरपाटी गा.वि.स सिमानासम्म मूलसडकसँग जोडिएका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "पासाङल्हामू चोकदेखि जोरपाटी गा.वि.स सिमानासम्म मूलसडक",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "sq_meter",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 5060000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-010",
+    "tracking": {
+      "sn_or_nirnaya_number": "१४ (च)",
+      "raw_description": "१४ (च) गोपीकृष्ण सिनेमा हल नजिक चक्रपथ ट्रयाकबाट उक्त हल हुदै शान्ति गोरेटोबाट झर्ने बाटो मिसिएको ठाउं हुदै पुलिस वाँयाबाट कपन जाने बाटो र दाँया महाकाल पानी ट्याङकीतर्फ निस्कने र महाकालबाट कपन गा.वि.स. भवनतर्फ जाने र बेख जाने बाटोको कपन गा.वि.स.को सिमानासम्मको सडकसंग जोडिएका दाँयाबाँया र गोपीकृष्ण नगर जाने र चक्रपथको ट्रयाकबाट सुरु भई सो देखि गोपीकृष्ण नगर एकीकरण आयोजनाको र वडा नं. ६ तर्फको साततले घरसम्म, कपन बेख जाने बाटोसम्म, कपन गा.वि.स. भवन जाने मूलबाटो र महांकालसम्मको र सो भित्र पर्ने जग्गाहरुको"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "गोपीकृष्ण सिनेमा हल नजिक चक्रपथ ट्रयाक, शान्ति गोरेटो, कपन जाने बाटो, महाकाल पानी ट्याङकी, गोपीकृष्ण नगर एकीकरण आयोजना क्षेत्र",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "sq_meter",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 3550000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-011",
+    "tracking": {
+      "sn_or_nirnaya_number": "१४ (छ)",
+      "raw_description": "१४ (छ) मित्रपार्कदेखि गौरीघाट चोकसम्म मूल सडकसंग जोडिएका, मित्रपार्कदेखि गौरीघाट चोकसम्म पर्ने जग्गाहरुको"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "मित्रपार्कदेखि गौरीघाट चोकसम्म मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "sq_meter",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 3300000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-012",
+    "tracking": {
+      "sn_or_nirnaya_number": "१४ (ज)",
+      "raw_description": "१४ (ज) चाबहिल चोकको पिपलबोट हुदै गौरीघाट चोकसम्म जोडिएका दायाँबायाँको जग्गाहरु पर्ने जग्गाहरुको"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "चाबहिल चोकको पिपलबोट हुँदै गौरीघाट चोकसम्म",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "sq_meter",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 2530000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-013",
+    "tracking": {
+      "sn_or_nirnaya_number": "१४ (झ)",
+      "raw_description": "१४ (झ) चुच्चेपाटी चोकदेखि महाकालको पिपलबोट महाकाल स्थानसम्म मूलसडकसंग जोडिएका दायाँ वायाँ पर्ने जग्गाहरुको"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "चुच्चेपाटी चोकदेखि महाकालको पिपलबोट महाकाल स्थानसम्म मूलसडक",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "sq_meter",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 2530000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-014",
+    "tracking": {
+      "sn_or_nirnaya_number": "१४ (ञ)",
+      "raw_description": "१४ (ञ) महाकालस्थानदेखि जोरपाटी गा.वि.स. सिमानासम्मको मूल सडकको दाँया बाँया, महाकाल स्थानदेखि आरुबारी जोरपाटी सिमानासम्म पर्ने जग्गाहरुको"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "महाकालस्थानदेखि जोरपाटी गा.वि.स. सिमानासम्मको मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "sq_meter",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 2530000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-015",
+    "tracking": {
+      "sn_or_nirnaya_number": "१४ (ट)",
+      "raw_description": "१४ (ट) चाबहिल चोकदेखि गणेशस्थान हुँदै भत्केको पुलसम्मको दाँया बाँया र चाबहिल चोक हुँदै सिफलचौरसम्म जग्गाहरुको"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "चाबहिल चोकदेखि गणेशस्थान हुँदै भत्केको पुलसम्म र सिफलचौरसम्म",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "sq_meter",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 3300000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-016",
+    "tracking": {
+      "sn_or_nirnaya_number": "१४ (ठ)",
+      "raw_description": "१४ (ठ) कालोपुलदेखि गौशालातर्फ आउने बाटोले छोएको दायांबायां जग्गाहरुको"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "कालोपुलदेखि गौशालातर्फ आउने बाटो",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "sq_meter",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 2800000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-017",
+    "tracking": {
+      "sn_or_nirnaya_number": "१४ (ड)",
+      "raw_description": "१४ (ड) बौद्ध स्तुपदेखि उत्तरतर्फ महेन्द्र बौद्ध मा.वि. हुँदै तिनचूले तर्फ निस्कने बाटो र रामहिटी चोकबाट जोरपाटी गा.वि.स. तर्फको मूल सडक निस्कने पिच सडकसंग जोडिएका दाँया बाँया, बौद्ध स्तुपा, स्तुपा हूदै तिनचूले र रामहिटी चोक नजिकदेखि रामहिटीबाट जोरपाटी मूल बाटोसम्म निस्कने बाटोको जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "बौद्ध स्तुपदेखि महेन्द्र बौद्ध मा.वि. हुँदै तिनचूले र रामहिटी चोकबाट जोरपाटी मूल सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "sq_meter",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "pitch_road": 3036000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-018",
+    "tracking": {
+      "sn_or_nirnaya_number": "१४ (ढ, ण, त)",
+      "raw_description": "१४ (ढ) गोपीकृष्ण नगर जग्गा एकीकरण आयोजना भित्रको जग्गाको आठ मिटर बाटोसंग जोडिएको दाँया बाँयाका जग्गाहरु, (ण) ऐ.ऐ. को ४ मिटर बाटोसंग जोडिएको दाँया बाँयाका जग्गाहरु, (त) ऐ.ऐ. को ६ मिटर बाटोसंग जोडिएको दाँया बाँयाका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "गोपीकृष्ण नगर जग्गा एकीकरण आयोजना",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "sq_meter",
+      "is_default_rate": false,
+      "rates_by_width": {
+        "above_8m": 2530000,
+        "6_to_8m": 2500000,
+        "4_to_6m": 1900000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-019",
+    "tracking": {
+      "sn_or_nirnaya_number": "१४ (थ)",
+      "raw_description": "१४ (थ) गौरीघाट चोकदेखि पूर्वतर्फ बागमती ढलले निर्माण गरेको बागमती किनाराको सडक हुँदै जोरपाटी गा.वि.स.को सिमानासम्म र सो बीचमा पर्ने जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "गौरीघाट चोकदेखि बागमती किनाराको सडक हुँदै जोरपाटी गा.वि.स.को सिमानासम्म",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "sq_meter",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 2530000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-020",
+    "tracking": {
+      "sn_or_nirnaya_number": "१४ (द)",
+      "raw_description": "१४ (द) गौरीघाट चोकदेखि टुसाल निस्कने र गौरीघाट चोकबाट बौद्धसम्म जाने मूलसडकसंग जोडिएका जग्गा र गौरीघाटदेखि बौद्ध मूल सडक निस्कने (चोक) जग्गाहरु र सो बीचमा पर्ने जग्गाहरुको"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "गौरीघाट चोकदेखि टुसाल र बौद्ध जाने मूलसडक",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "sq_meter",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 2530000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-021",
+    "tracking": {
+      "sn_or_nirnaya_number": "१४ (थ)",
+      "raw_description": "१४ (थ) भत्केको पुल हुँदै कालो पुलसम्मको पिच सडकसंग जोडिएका र सो बीचमा पर्ने जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "भत्केको पुल हुँदै कालो पुलसम्मको पिच सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "sq_meter",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "pitch_road": 3300000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-022",
+    "tracking": {
+      "sn_or_nirnaya_number": "१४ (न)",
+      "raw_description": "१४ (न) कालोपुल हुँदै मित्रपार्क चोक दूरसञ्चार पछाडिको मूलसडक निस्किने बाटो तथा कालोपुल हूदै चाबहिल गणेशस्थान निस्किने बाटोसंग जोडिएका दायाँबायाँ र मित्रपार्क चोक हुँदै दूरसञ्चार पछाडि मूलसडक निस्कने बाटोसम्मको दाँया बाँयाका जग्गा र सो बीचमा पर्ने जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "कालोपुल हुँदै मित्रपार्क चोक दूरसञ्चार पछाडिको मूलसडक र चाबहिल गणेशस्थान निस्किने बाटो",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "sq_meter",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 3300000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-023",
+    "tracking": {
+      "sn_or_nirnaya_number": "१४ (प)",
+      "raw_description": "१४ (प) गणेशस्थान तरकारी बजारबाट गंगाहिटी हुँदै चक्रपथ निस्कने बाटोको दाँया बाँया र चक्रपथ निस्कने चोकसम्मको र सो बीचमा दाँया बाँयाका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "गणेशस्थान तरकारी बजारबाट गंगाहिटी हुँदै चक्रपथ निस्कने बाटो",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "sq_meter",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 2800000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-024",
+    "tracking": {
+      "sn_or_nirnaya_number": "१४ (फ)",
+      "raw_description": "१४ (फ) बौद्ध स्तुपा परिसरसंग जोडिएको वरिपरिका कित्ता जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "landmark",
+      "route_description_np": "बौद्ध स्तुपा परिसर",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "sq_meter",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 4450000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-025",
+    "tracking": {
+      "sn_or_nirnaya_number": "१४ (ब)",
+      "raw_description": "१४ (ब) सहायक पिच ४ मिटर सम्म चौडाई भएको दाँया वाँया जोडिएका जग्गाहरु (वडा नं-६)"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "sq_meter",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "auxiliary_pitch": 1520000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-026",
+    "tracking": {
+      "sn_or_nirnaya_number": "१४ (य)",
+      "raw_description": "१४ (य) सहायक पिच ४ मिटर बढी सम्म चौडाई भएको दाँया बाँया जोडिएका जग्गाहरु (वडा नं -६)"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "sq_meter",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "auxiliary_pitch": 2530000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-027",
+    "tracking": {
+      "sn_or_nirnaya_number": "१४ (म)",
+      "raw_description": "१४ (म) सहायक पिच ४ मिटर सम्म चौडाई भएको दाँया वाँया जोडिएका जग्गाहरु (वडा नं-७)"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "sq_meter",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "auxiliary_pitch": 1775000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-028",
+    "tracking": {
+      "sn_or_nirnaya_number": "१४ (भ)",
+      "raw_description": "१४ (भ) सहायक पिच ४ मिटर बढी सम्म चौडाई भएको दाँया बाँया जोडिएका जग्गाहरु (वडा नं-७)"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "sq_meter",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "auxiliary_pitch": 2500000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-029",
+    "tracking": {
+      "sn_or_nirnaya_number": "१५ (क, ख, ग, घ)",
+      "raw_description": "१५ नगर विकासबाट वितरण गरिएका घडेरी जग्गा (क) ८ मिटरभन्दा माथिको मोटरबाटो भएको, (ख) ८ मिटरसम्मको मोटरबाटो भएको, (ग) ६ मिटरसम्मको मोटरबाटो भएको, (घ) ४ मिटरसम्मको मोटरबाटो भएको"
+    },
+    "location": {
+      "geographic_type": "area",
+      "route_description_np": "नगर विकासबाट वितरण गरिएका घडेरी जग्गा",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "sq_meter",
+      "is_default_rate": false,
+      "rates_by_width": {
+        "above_8m": 3036000,
+        "6_to_8m": 2500000,
+        "4_to_6m": 2150000,
+        "below_4m": 1900000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-030",
+    "tracking": {
+      "sn_or_nirnaya_number": "१५ (ङ)",
+      "raw_description": "१५ ङ) वडा नं. ७ को हकमा धोवीखोला कोरिडोर सडकसँग जोडिएका जग्गा"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "वडा नं. ७ धोवीखोला कोरिडोर सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "sq_meter",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 3300000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-031",
+    "tracking": {
+      "sn_or_nirnaya_number": "१६",
+      "raw_description": "१६ च) अन्य ८ मिटर भन्दा ठुलो सडकले छोएका जग्गा, सरस्वतीनगर मूलसडक दायाँबायाँका जग्गाहरु"
+    },
+    "location": {
+      "geographic_type": "route",
+      "route_description_np": "सरस्वतीनगर मूलसडक र अन्य ८ मिटर भन्दा ठुलो सडक",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "sq_meter",
+      "is_default_rate": false,
+      "rates_by_surface": {
+        "main_road": 3036000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-032",
+    "tracking": {
+      "sn_or_nirnaya_number": "१७",
+      "raw_description": "१७ सि.नं. १४.१५,१६ वाहेक अन्य क्षेत्रका कच्ची सडक"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "sq_meter",
+      "is_default_rate": true,
+      "rates_by_surface": {
+        "kachchi_gravel": 1265000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-033",
+    "tracking": {
+      "sn_or_nirnaya_number": "१८",
+      "raw_description": "१८ गोरेटो बाटो"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "sq_meter",
+      "is_default_rate": true,
+      "rates_by_surface": {
+        "goreto_road": 1015000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  },
+  {
+    "record_id": "Chabahil-1-034",
+    "tracking": {
+      "sn_or_nirnaya_number": "१९",
+      "raw_description": "१९ बाटो नभएका जग्गा"
+    },
+    "location": {
+      "geographic_type": "ward",
+      "administrative_bounds": {
+        "current_municipality": "Kathmandu",
+        "current_wards": [
+          6,
+          7
+        ]
+      }
+    },
+    "valuation": {
+      "unit": "sq_meter",
+      "is_default_rate": true,
+      "rates_by_surface": {
+        "no_road": 760000
+      }
+    },
+    "source_doc": "Land_Valuation_Chabahil_Kathmandu.md"
+  }
+]
