@@ -20,7 +20,7 @@ def write_valued_shapefile(input_shp: Path, output_shp: Path, df: pd.DataFrame, 
     if test_parcel_id:
         gdf = gdf.loc[df_indexed.index]
         
-    cols = ["match_type", "rate_per_aana", "total_minimum_value", "source_rule_id", "reasoning"]
+    cols = ["match_type", "rate_per_aana", "area_aana", "total_minimum_value", "source_rule_id", "reasoning"]
     for col in cols:
         gdf[col] = df_indexed[col]
         
@@ -112,6 +112,19 @@ def main() -> None:
                 rate = row.get("m_rate")
                 reasoning = f"{match_prefix} Match (Main Rate): {row.get('desc')}"
                 
+            # Normalize rate based on the parsed unit to ensure consistency (rate_per_aana)
+            unit_str = str(row.get("unit", "")).strip().lower()
+            if rate and rate > 0:
+                if unit_str == "sq_meter":
+                    rate = rate * 31.795
+                    reasoning += " (Converted from sq_meter to aana)"
+                elif unit_str == "sq_ft" or unit_str == "sq_feet":
+                    rate = rate * 342.25
+                    reasoning += " (Converted from sq_ft to aana)"
+                elif unit_str == "ropani":
+                    rate = rate / 16.0
+                    reasoning += " (Converted from ropani to aana)"
+            
             source_rule = str(row["rule_id"])
             
         # Ultimate Fallback
@@ -121,10 +134,15 @@ def main() -> None:
             source_rule = "none"
             reasoning = "Absolute Fallback: No zone match or rate is zero."
 
-        area = row.get("area_aana")
+        area_m2 = row.get("area_m2")
+        try:
+            area = float(area_m2) / 31.795
+        except (TypeError, ValueError):
+            area = row.get("area_aana")
+            
         total = ""
         try:
-            if rate is not None and not pd.isna(rate):
+            if rate is not None and not pd.isna(rate) and area:
                 total = round(float(rate) * float(area), 2)
         except (TypeError, ValueError):
             total = ""
@@ -133,6 +151,7 @@ def main() -> None:
         out_row.update({
             "match_type": matched_by,
             "rate_per_aana": rate if rate else "",
+            "area_aana": area, # Use the mathematically derived area for consistency
             "total_minimum_value": total,
             "source_rule_id": source_rule,
             "reasoning": reasoning

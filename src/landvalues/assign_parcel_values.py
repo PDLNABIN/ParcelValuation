@@ -37,7 +37,7 @@ def assign_values_to_parcels(
     # Buffer val_lines by 15m just to intersect them with real roads
     if not val_lines.empty:
         val_lines_buf = val_lines.copy()
-        val_lines_buf['geometry'] = val_lines_buf.geometry.buffer(15.0)
+        val_lines_buf['geometry'] = val_lines_buf.geometry.buffer(100.0)
         
         # Spatial join real roads to valuation lines
         real_roads_valued = gpd.sjoin(real_roads, val_lines_buf, how='inner', predicate='intersects')
@@ -49,8 +49,45 @@ def assign_values_to_parcels(
             real_roads_valued = real_roads_valued.drop(columns=['index_left'])
         
         # Keep highest rate if a real road intersects multiple valuation lines
-        rate_cols = ['m_rate', 'p_rate', 'k_rate', 'g_rate']
-        real_roads_valued['max_rate'] = real_roads_valued[rate_cols].max(axis=1)
+        def get_width_rate(row):
+            w = float(row.get('road_width', 4.0))
+            rate = 0.0
+            
+            # First try direct width rates (if the rule provided them)
+            if w > 8:
+                rate = float(row.get('w_above8', 0.0) or 0.0)
+            if w > 6 and rate == 0.0:
+                rate = float(row.get('w_6to8', 0.0) or 0.0)
+            if w >= 4 and rate == 0.0:
+                rate = float(row.get('w_4to6', 0.0) or 0.0)
+            if rate == 0.0:
+                rate = float(row.get('w_below4', 0.0) or 0.0)
+            
+            # Fallback: Generate surface type from width
+            if rate == 0.0:
+                m_r = float(row.get('m_rate', 0.0) or 0.0)
+                p_r = float(row.get('p_rate', 0.0) or 0.0)
+                k_r = float(row.get('k_rate', 0.0) or 0.0)
+                g_r = float(row.get('g_rate', 0.0) or 0.0)
+                
+                if w >= 8:
+                    rate = m_r if m_r > 0 else p_r
+                elif w >= 6:
+                    rate = p_r if p_r > 0 else (m_r if m_r > 0 else k_r)
+                elif w >= 4:
+                    rate = k_r if k_r > 0 else p_r
+                else:
+                    rate = g_r if g_r > 0 else k_r
+            
+            # Absolute fallback to max surface rate if still 0
+            if rate == 0.0:
+                rate_cols = ['m_rate', 'p_rate', 'k_rate', 'g_rate']
+                valid_cols = [c for c in rate_cols if c in row]
+                if valid_cols:
+                    rate = row[valid_cols].max()
+            return rate
+            
+        real_roads_valued['max_rate'] = real_roads_valued.apply(get_width_rate, axis=1)
         real_roads_valued = real_roads_valued.sort_values('max_rate', ascending=False)
         real_roads_valued = real_roads_valued[~real_roads_valued.index.duplicated(keep='first')]
         
@@ -112,7 +149,14 @@ def assign_values_to_parcels(
         if not unvalued_chunk.empty and not val_polys.empty:
             joined_poly = gpd.sjoin(unvalued_chunk, val_polys, how="inner", predicate="intersects")
             if not joined_poly.empty:
-                joined_poly['max_poly_rate'] = joined_poly[['m_rate', 'p_rate', 'k_rate', 'g_rate', 'no_rd']].max(axis=1)
+                def get_no_road_rate(row):
+                    rate = float(row.get('no_rd', 0.0) or 0.0)
+                    if rate == 0.0:
+                        rates = [float(row.get(c, 0.0) or 0.0) for c in ['m_rate', 'p_rate', 'k_rate', 'g_rate'] if float(row.get(c, 0.0) or 0.0) > 0]
+                        rate = min(rates) if rates else 0.0
+                    return rate
+                    
+                joined_poly['max_poly_rate'] = joined_poly.apply(get_no_road_rate, axis=1)
                 
                 if 'priority' in joined_poly.columns:
                     joined_poly = joined_poly.sort_values(['priority', 'max_poly_rate'], ascending=[False, False])

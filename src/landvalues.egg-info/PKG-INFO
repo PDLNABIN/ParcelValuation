@@ -10,17 +10,11 @@ Requires-Dist: pyproj==3.7.2
 Requires-Dist: pandas==3.0.3
 Requires-Dist: openpyxl==3.1.5
 Requires-Dist: google-genai==2.12.0
-Requires-Dist: rank-bm25==0.2.2
 Requires-Dist: tqdm==4.68.4
-Requires-Dist: chromadb
-Requires-Dist: sentence-transformers
-Requires-Dist: transformers
-Requires-Dist: torch
-Requires-Dist: einops
 
-﻿# Land Values Pipeline
+# Land Values Pipeline
 
-This project extracts parcel facts from GIS layers and prepares auditable land valuation matches from rule tables and valuation documents.
+This project provides an automated pipeline to extract parcel facts from GIS layers and parse Nepali Malpot valuation documents (PDFs and Markdown) into structured valuation rules and spatial zones.
 
 ## Project Structure
 
@@ -28,174 +22,75 @@ This project extracts parcel facts from GIS layers and prepares auditable land v
 E:\landvalues
 |-- data/
 |   |-- raw/
-|   |   |-- gis/                  # Source shapefiles and GIS sidecar files
-|   |   `-- valuation_docs/       # Markdown valuation documents to parse
-|-- docs/                         # Project notes and structure docs
-|-- outputs/
-|   |-- facts/                    # Extracted parcel fact tables
-|   |-- values/                   # Rule and RAG valuation outputs
-|   |-- audit/                    # Candidate/review tables
-|   `-- cache/                    # LLM cache files
-|-- rules/
-|   |-- raw/                      # First-pass extracted rule tables
-|   |-- normalized/               # Reviewed valuation_rules.csv lives here
-|   `-- templates/                # Rule schemas/templates
-|-- scripts/                      # Convenience PowerShell commands
-|-- src/landvalues/               # Python package
-|-- .gitignore
+|   |   |-- gis/                  # Source GIS layers
+|   |   |-- valuation_docs/
+|   |       |-- pdf/              # Source PDF valuation documents
+|   |       `-- md/               # Intermediate Markdown valuation documents
+|-- docs/                         # Project notes, rules, and extraction prompts
+|-- outputs/                      # Generated facts, parsed rules, zones, and valued parcels
+|-- src/landvalues/               # Python package (CLI and pipeline modules)
 |-- pyproject.toml
 |-- README.md
 `-- requirements.txt
 ```
 
-## Data Expected
+## Setup & Installation
 
-Current input GIS layers are in `data/raw/gis`:
+You need Python 3.12+ and `pip`. A `.env` file should contain your `GEMINI_API_KEY` and `CHANDRA_API_KEY`.
 
-- `parcels.shp`
-- `roads.shp`
-- `admin_boundaries_kathmandu.shp`
+1. **Set up a virtual environment and install dependencies**:
+```powershell
+python -m venv .venv
+.\.venv\Scripts\activate
+pip install -r requirements.txt
+```
 
-The layers use different coordinate systems, so the extractor reprojects roads and admin boundaries into the parcel CRS before spatial matching.
+2. **Install the package in editable mode**:
+This will install the `landvalues` CLI tool into your environment.
+```powershell
+pip install -e .
+```
 
-## Setup
+## Usage: The `landvalues` CLI
+
+The `landvalues` CLI is designed to run the **entire pipeline end-to-end** in one command. It will:
+1. Process PDFs using Chandra OCR to extract text.
+2. Parse the text using Gemini to build structured valuation rules.
+3. Generate the spatial valuation zones.
+4. Assign the final land values to your parcel geometries.
 
 ```powershell
-cd E:\landvalues
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+# Display help and available options
+landvalues --help
 ```
 
-Optional editable install:
+### Run the End-to-End Pipeline
+
+Just point the tool at your directory of PDFs (or a specific file):
 
 ```powershell
-cd E:\landvalues
-.\.venv\Scripts\python.exe -m pip install -e .
+landvalues data/raw/valuation_docs/pdf --gemini-key YOUR_KEY --chandra-key YOUR_KEY
 ```
+*(If your keys are already in the `.env` file, you can omit the key flags).*
 
-## Extract Parcel Facts
+**Outputs**:
+A new timestamped folder will be created in `outputs/valuation_rules/` containing:
+- `*_merged_rules.json`: The extracted structured rules.
+- `*_zones.gpkg`: The intermediate spatial valuation zones.
+- `*_Valued_Parcels.gpkg`: The final parcels with all values assigned!
+
+### Optional: Extract Parcel Facts Only
+
+If you only need to extract spatial facts (e.g., roads, intersections) from your GIS layers without running the valuation matching:
 
 ```powershell
-cd E:\landvalues
-$env:PYTHONPATH="E:\landvalues\src"
-.\.venv\Scripts\python.exe -m landvalues.extract_parcel_facts
+python -m landvalues.extract_parcel_facts
 ```
 
-Outputs:
+*Outputs*:
+- `outputs/facts/parcel_facts.csv`
+- `outputs/facts/parcel_facts.xlsx`
 
-- `outputs\facts\parcel_facts.csv`
-- `outputs\facts\parcel_facts.xlsx`
+## Notes on Road Width Limitation
 
-Important fields:
-
-- `municipality`, `ward`
-- `touches_road`
-- `connected_road_name`
-- `connected_road_highway`
-- `connected_road_type`
-- `connected_road_width_m`
-- `nearest_chowk_area_name`
-- `needs_spatial_review`
-
-## Road Width Limitation
-
-The current road layer does not contain a real width field. The extractor therefore infers width from OSM `highway` class unless a width column is later added. Rows with inferred or missing width are marked in `spatial_review_reason` and `data_quality_flags`.
-
-## Match Values With Reviewed Rules
-
-Create a reviewed valuation rule file at:
-
-```text
-rules\normalized\valuation_rules.csv
-```
-
-Use `rules\templates\valuation_rules_template.csv` as the starting schema.
-
-Then run:
-
-```powershell
-cd E:\landvalues
-$env:PYTHONPATH="E:\landvalues\src"
-.\.venv\Scripts\python.exe -m landvalues.match_values
-```
-
-Outputs:
-
-- `outputs\values\parcel_values.csv`
-- `outputs\values\parcel_values.xlsx`
-
-## RAG + Gemini Valuation Matching
-
-This path treats `data/raw/valuation_docs` as the official source of valuation information. Each run rebuilds `rules/raw/raw_valuation_rules.csv` from the Nepali Markdown documents, uses parcel GIS facts as the query, retrieves candidate official rule rows with BM25/RAG, and asks Gemini to choose only from those cited candidates with structured JSON.
-
-Set your key first:
-
-```powershell
-$env:GEMINI_API_KEY="YOUR_KEY"
-```
-
-Dry-run retrieval without LLM calls:
-
-```powershell
-cd E:\landvalues
-$env:PYTHONPATH="E:\landvalues\src"
-.\.venv\Scripts\python.exe -m landvalues.rag_gemini_match --dry-run --limit-groups 20 --output outputs\values\rag\parcel_values_rag_dryrun.csv --xlsx outputs\values\rag\parcel_values_rag_dryrun.xlsx --candidates-output outputs\audit\rag_candidate_groups_dryrun.csv
-```
-
-Run Gemini on all parcel fact groups:
-
-```powershell
-cd E:\landvalues
-$env:PYTHONPATH="E:\landvalues\src"
-.\.venv\Scripts\python.exe -m landvalues.rag_gemini_match --model gemini-3.1-flash-lite
-```
-
-Useful options:
-
-- `--limit-groups 50` tests only the first 50 unique parcel signatures.
-- `--source-filter Kalanki` restricts retrieval to rules from files whose names contain `Kalanki`.
-- `--top-k 15` controls how many candidate valuation rules go to Gemini.
-
-Outputs:
-
-- `outputs\values\rag\parcel_values_rag.csv`
-- `outputs\values\rag\parcel_values_rag.xlsx`
-- `outputs\audit\rag_candidate_groups.csv`
-- `outputs\cache\rag_gemini_cache.jsonl`
-
-## Extract Raw Rules From Markdown Valuation Documents
-
-Put `.md` valuation documents in:
-
-```text
-data\raw\valuation_docs
-```
-
-Then run:
-
-```powershell
-cd E:\landvalues
-$env:PYTHONPATH="E:\landvalues\src"
-.\.venv\Scripts\python.exe -m landvalues.extract_raw_rules
-```
-
-This produces `rules\raw\raw_valuation_rules.csv` with:
-
-- `source_file`
-- `section_heading`
-- `parent_heading`
-- `raw_condition`
-- `raw_rate_text`
-- `rate_per_aana`
-
-Use this as the reviewable intermediate table before creating the final normalized `valuation_rules.csv`. Nepali currency formats such as `।००`, `/००`, and `/-` are parsed as rupee formatting; OCR-looking all-digit rates that need trailing-zero correction are marked in `rate_parse_note`.
-
-## Recommended Flow
-
-1. Keep original GIS and valuation documents in `data/raw`.
-2. Run fact extraction to produce `outputs/facts`.
-3. Extract raw valuation rules into `rules/raw`.
-4. Review and normalize rules into `rules/normalized/valuation_rules.csv`.
-5. Run `match_values` for deterministic matching or `rag_gemini_match` for assisted matching.
-6. Keep candidate tables in `outputs/audit` for review.
-
-
+The current road layer does not contain a real width field. The extractor infers width from the OSM `highway` class unless a width column is later added. Rows with inferred or missing width are marked in `spatial_review_reason` and `data_quality_flags`.

@@ -36,15 +36,19 @@ Return exactly one JSON object with this schema and these exact keys in every re
 {
   "records": [
     {
-      "record_id": "string (e.g., 'Chabahil-1-001')",
-      "tracking": { "sn_or_nirnaya_number": "string", "raw_description": "string" },
+      "record_id": "string (MUST start naming main records sequentially as 'ID1', 'ID2', 'ID3', etc. Use these exact IDs in applies_to for sub-rules)",
+      "tracking": { 
+        "sn_or_nirnaya_number": "string", 
+        "raw_description": "string",
+        "applies_to": ["string (the record_ids of the base rules this sub-rule applies to; use an array if it applies to multiple SNs/records)"]
+      },
       "location": { "geographic_type": "string", "route_description_np": "string", "administrative_bounds": { "current_municipality": "string", "current_wards": [1, 2] } },
       "valuation": {
-        "unit": "string",
+        "unit": "string (e.g. 'aana', 'sq_meter', 'bigha' - MUST be consistent)", 
         "is_default_rate": false,
-        "rates_by_surface": { "main_road": 0, "pitch_road": 0, "auxiliary_pitch": 0, "kachchi_gravel": 0, "goreto_road": 0, "no_road": 0 },
-        "rates_by_width": { "above_8m": 0, "6_to_8m": 0, "4_to_6m": 0, "below_4m": 0 },
-        "rates_by_area_class": { "class_ka": 0, "class_kha": 0, "class_ga": 0, "class_gha": 0, "class_nga": 0, "class_cha": 0 }
+        "rates_by_surface": { "main_road": "number (OMIT IF 0)", "pitch_road": "number (OMIT IF 0)", "auxiliary_pitch": "number (OMIT IF 0)", "kachchi_gravel": "number (OMIT IF 0)", "goreto_road": "number (OMIT IF 0)", "no_road": "number (OMIT IF 0)" },
+        "rates_by_width": { "above_8m": "number (OMIT IF 0)", "6_to_8m": "number (OMIT IF 0)", "4_to_6m": "number (OMIT IF 0)", "below_4m": "number (OMIT IF 0)" },
+        "rates_by_area_class": { "class_ka": "number (OMIT IF 0)", "class_kha": "number (OMIT IF 0)", "class_ga": "number (OMIT IF 0)", "class_gha": "number (OMIT IF 0)", "class_nga": "number (OMIT IF 0)", "class_cha": "number (OMIT IF 0)" }
       }
     }
   ]
@@ -64,6 +68,10 @@ Global extraction rules:
 - Use canonical English municipality names when clear: Kathmandu, Budhanilakantha, Gokarneshwor, Kageshwori Manahora, Shankharapur, Tokha, Tarakeshwor, Kirtipur, Chandragiri, Dakshinkali, Nagarjun.
 - If the current municipality is not explicitly recoverable from the current heading or inherited parent, use the issuing office area only if the document clearly implies it; otherwise use an empty string.
 - Set geographic_type as exactly one of route, ward, area, or landmark.
+  - CRITICAL GEOGRAPHIC CLASSIFICATION RULE: If a row defines generic surface or width conditions (e.g., "४ मिटर भन्दा बढी चौडाई भएका पिचसडक", "गोरेटो बाटो", "बाटो नभएका जग्गा", "कच्चि मोटरबाटो") and does NOT mention a specific, unique road connecting place A to place B (e.g., "चक्रपथ नारायण गोपाल चोकबाट"), it MUST NEVER BE CLASSIFIED AS `route`.
+    * If it falls under a specific ward number, set `geographic_type`: `ward`.
+    * If it falls under a VDC, municipality, or area heading WITHOUT explicit ward numbers (e.g. "महाँकाल"), set `geographic_type`: `area` and put the VDC/area name in `route_description_np`.
+    * Set `is_default_rate`: true for these generic fallback conditions.
 - Surface key mapping: main_road for मूल सडक, मेन सडक, राजमार्ग, चक्रपथ, or named primary route; pitch_road for पिच/पक्की/ढलान; auxiliary_pitch for सहायक पिच or भित्री पिच; kachchi_gravel for कच्ची/ग्राभेल; goreto_road for गोरेटो; no_road for बाटो नभएको.
 - Width key mapping: above_8m for greater than or equal to 8m; 6_to_8m for 6m to 8m; 4_to_6m for greater than 4m up to 6m or generic ४ मिटर भन्दा बढी when no higher bucket is specified; below_4m for 4m or below.
 - Class key mapping: "क" -> class_ka, "ख" -> class_kha, "ग" -> class_ga, "घ" -> class_gha, "ङ" -> class_nga, "च" -> class_cha.
@@ -81,7 +89,7 @@ Document-specific instructions for Chabahil:
 - Bold rows usually define former VDC/current municipality scope. Rows like (क) वार्ड नं. १ र ३ का लागि define ward scope for subsequent child rows. Rows like (अ), (आ), (इ), (ई), (उ), (ऊ) are leaf valuation conditions.
 - Build context as: निर्णय नं.-१ -> top serial -> bold parent area/former VDC -> ward group -> leaf row.
 - For ward-group standard surface/width rows, create one record per leaf condition unless the source row itself contains multiple rates for the same scope.
-- Use geographic_type ward for ward-wide surface conditions, route for road/chowk/bridge/corridor rows, and area for named project/colony/neighborhood rows without a route.
+- Use geographic_type ward for ward-wide surface conditions, route for road/chowk/bridge/corridor rows, and area for named project/colony/neighborhood rows without a route.\n
 - Infer unit aana from the table heading प्रति आना.
 - Map ४ मिटर भन्दा बढी to rates_by_width.4_to_6m unless a wider bucket is explicit. Map ४ मिटर वा सो भन्दा कम to below_4m.
 - Use record IDs beginning Chabahil-1-.
@@ -96,6 +104,7 @@ Document-specific instructions for Dilli Bazar:
 - Rule ९२ explicitly provides the default `rates_by_area_class` for the entire region. Extract it with `is_default_rate: true`.
 - Extract no-road/default prose such as बाटो नभएको (वर्ग नखुलेको हकमा मात्र) as is_default_rate true with no_road.
 - STRICT UNIT RULE: Always set unit to "aana". Do not use "आना" or "प्रतिआना".
+- Phrases like "बाटो नभएका जग्गा" (no road), "गोरेटो बाटो" (trail), "कच्ची बाटो" (dirt road), or "मूल बाटो" (main road) WITHOUT a specific place name are NOT routes. If they appear alone, they are generic surface types. Set `is_default_rate`: true, `geographic_type`: `ward`, and map the rate to the appropriate `rates_by_surface` key (e.g., `no_road`).
 - ALWAYS strip trailing or descriptive texts like "को दायांबायां", "को दायाँबायाँ", "जग्गाहरुको दायांबायां", "जोडिएका जग्गाहरु", and "मुलबाटोसंग जोडिएका जग्गाहरु" from `route_description_np`.
 - ALWAYS use `geographic_type`: `area` for ANY row that mentions a project, colony, or land pooling (e.g., "जग्गा एकीकरण आयोजना", "नगरविकास आयोजना"), EVEN IF the description mentions a road inside that project. NEVER use `route` for these.
 - For generic ward-wide or municipality-wide class rates (e.g. "क वर्गको लागि", or prose rules like ९२, ९३, ९४) that do NOT specify a named route or project, ALWAYS use `geographic_type`: `ward`.

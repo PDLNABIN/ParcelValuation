@@ -1,6 +1,6 @@
 # Land Values Pipeline
 
-This project extracts parcel facts from GIS layers and parses Nepali Malpot valuation documents into structured valuation rules/zones.
+This project provides an automated pipeline to extract parcel facts from GIS layers and parse Nepali Malpot valuation documents (PDFs and Markdown) into structured valuation rules and spatial zones.
 
 ## Project Structure
 
@@ -9,111 +9,74 @@ E:\landvalues
 |-- data/
 |   |-- raw/
 |   |   |-- gis/                  # Source GIS layers
-|   |   `-- valuation_docs/       # Source Markdown valuation documents
-|-- docs/                         # Project notes and extraction prompts
+|   |   |-- valuation_docs/
+|   |       |-- pdf/              # Source PDF valuation documents
+|   |       `-- md/               # Intermediate Markdown valuation documents
+|-- docs/                         # Project notes, rules, and extraction prompts
 |-- outputs/                      # Generated facts, parsed rules, zones, and valued parcels
-|-- scripts/                      # Convenience PowerShell commands
-|-- src/landvalues/               # Python package
+|-- src/landvalues/               # Python package (CLI and pipeline modules)
 |-- pyproject.toml
 |-- README.md
 `-- requirements.txt
 ```
 
-## Setup
+## Setup & Installation
+
+You need Python 3.12+ and `pip`. A `.env` file should contain your `GEMINI_API_KEY` and `CHANDRA_API_KEY`.
+
+1. **Set up a virtual environment and install dependencies**:
+```powershell
+python -m venv .venv
+.\.venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+2. **Install the package in editable mode**:
+This will install the `landvalues` CLI tool into your environment.
+```powershell
+pip install -e .
+```
+
+## Usage: The `landvalues` CLI
+
+The `landvalues` CLI is designed to run the **entire pipeline end-to-end** in one command. It will:
+1. Process PDFs using Chandra OCR to extract text.
+2. Parse the text using Gemini to build structured valuation rules.
+3. Generate the spatial valuation zones.
+4. Assign the final land values to your parcel geometries.
 
 ```powershell
-cd E:\landvalues
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+# Display help and available options
+landvalues --help
 ```
 
-Optional editable install:
+### Run the End-to-End Pipeline
+
+Just point the tool at your directory of PDFs (or a specific file):
 
 ```powershell
-cd E:\landvalues
-.\.venv\Scripts\python.exe -m pip install -e .
+landvalues data/raw/valuation_docs/pdf --gemini-key YOUR_KEY --chandra-key YOUR_KEY
 ```
+*(If your keys are already in the `.env` file, you can omit the key flags).*
 
-## Extract Parcel Facts
+**Outputs**:
+A new timestamped folder will be created in `outputs/valuation_rules/` containing:
+- `*_merged_rules.json`: The extracted structured rules.
+- `*_zones.gpkg`: The intermediate spatial valuation zones.
+- `*_Valued_Parcels.gpkg`: The final parcels with all values assigned!
+
+### Optional: Extract Parcel Facts Only
+
+If you only need to extract spatial facts (e.g., roads, intersections) from your GIS layers without running the valuation matching:
 
 ```powershell
-cd E:\landvalues
-$env:PYTHONPATH="E:\landvalues\src"
-.\.venv\Scripts\python.exe -m landvalues.extract_parcel_facts
+python -m landvalues.extract_parcel_facts
 ```
 
-Outputs:
+*Outputs*:
+- `outputs/facts/parcel_facts.csv`
+- `outputs/facts/parcel_facts.xlsx`
 
-- `outputs\facts\parcel_facts.csv`
-- `outputs\facts\parcel_facts.xlsx`
+## Notes on Road Width Limitation
 
-Important fields:
-
-- `municipality`, `ward`
-- `touches_road`
-- `connected_road_name`
-- `connected_road_highway`
-- `connected_road_type`
-- `connected_road_width_m`
-- `nearest_chowk_area_name`
-- `needs_spatial_review`
-
-## Parse Valuation Documents
-
-The parser reads Markdown valuation documents from:
-
-```text
-data\raw\valuation_docs
-```
-
-Regenerate structured valuation-rule JSON using the document-specific prompts:
-
-```powershell
-cd E:\landvalues
-$env:PYTHONPATH="E:\landvalues\src"
-.\.venv\Scripts\python.exe -m landvalues.build_valuation_zones --refresh-cache --parse-only
-```
-
-Limit parsing to one source document or one Markdown area/section:
-
-```powershell
-.\.venv\Scripts\python.exe -m landvalues.build_valuation_zones --refresh-cache --parse-only --source-filter Tokha
-.\.venv\Scripts\python.exe -m landvalues.build_valuation_zones --refresh-cache --parse-only --source-filter Manmaiju --area-filter काभ्रेस्थली
-```
-
-Output:
-
-- `outputs\valuation_rules\parsed_rules.json`
-
-## Build Valuation Zones
-
-Run the valuation parser and the spatial zone builder:
-
-```powershell
-cd E:\landvalues
-$env:PYTHONPATH="E:\landvalues\src"
-.\.venv\Scripts\python.exe -m landvalues.build_valuation_zones --refresh-cache
-```
-
-Output:
-
-- `outputs\valuation_rules\valuation_zones.gpkg`
-
-## End-To-End Valuation
-
-After building valuation zones, apply them to parcels:
-
-```powershell
-cd E:\landvalues
-$env:PYTHONPATH="E:\landvalues\src"
-.\.venv\Scripts\python.exe -m landvalues.end_to_end
-```
-
-Outputs:
-
-- `outputs\valued_parcels\valued_parcels.gpkg`
-- `outputs\valued_parcels\valued_parcels.json`
-
-## Road Width Limitation
-
-The current road layer does not contain a real width field. The extractor infers width from OSM `highway` class unless a width column is later added. Rows with inferred or missing width are marked in `spatial_review_reason` and `data_quality_flags`.
-
+The current road layer does not contain a real width field. The extractor infers width from the OSM `highway` class unless a width column is later added. Rows with inferred or missing width are marked in `spatial_review_reason` and `data_quality_flags`.

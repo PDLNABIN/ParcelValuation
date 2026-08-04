@@ -45,7 +45,7 @@ def parse_markdown_to_rules(gemini_client, text: str, source_doc: str | None = N
     for attempt in range(5):
         try:
             response = gemini_client.models.generate_content(
-                model="gemini-3.5-flash-lite",
+                model="gemini-3.5-flash",
                 contents=prompt,
                 config=config
             )
@@ -132,76 +132,6 @@ def parse_markdown_to_rules_nim(text: str, source_doc: str | None = None) -> lis
 
 
 
-def chunk_markdown_document(text: str, source_doc: str = "") -> list[str]:
-    lines = text.split('\n')
-    header_lines = []
-    for line in lines:
-        if line.startswith('|') and len(line.strip()) > 3:
-            break
-        header_lines.append(line)
-    header = "\n".join(header_lines).strip()
-    
-    table_lines = lines[len(header_lines):]
-    if not table_lines:
-        return [text]
-
-    chunks = []
-    current_chunk = []
-    
-    # Document-specific boundary detectors
-    def is_boundary(line: str, prev_lines: list[str]) -> bool:
-        if "Dillibazar" in source_doc:
-            import re
-            # 1. Non-table boundaries: Match **९२, **९७**, **१०४ etc.
-            if bool(re.match(r'^\*\*[१२३४५६७८९०]+', line)):
-                return True
-                
-            # 2. Table boundaries: New chunk starts on a row if the previous row was a fallback row
-            if line.startswith('|'):
-                # Look back up to 5 lines for the previous table row
-                for p_line in reversed(prev_lines[-5:]):
-                    if p_line.startswith('|'):
-                        if "सम्मका सहायक बाटोमा" in p_line or "आयोजना सम्पन्न नभएको" in p_line or "एकीकरणमा परेका" in p_line or "वर्ग खुलेका नगर क्षेत्रभित्रका" in p_line:
-                            return True
-                        break
-            return False
-            
-        elif "Chabahil" in source_doc:
-            # Match serial number rows like "| १ |" or "| ६,७,८ |"
-            # Or match bold VDC sub-headers like "| | **साविक जोरपाटी..."
-            import re
-            return bool(re.match(r'^\|\s*[१२३४५६७८९०,]+\s*\|', line)) or \
-                   bool(re.match(r'^\|\s*\|\s*\*\*(?:साविक|मूलपानी)', line))
-            
-        elif "Kalanki" in source_doc:
-            return line.startswith('###')
-            
-        elif "Sankhu" in source_doc:
-            import re
-            return bool(re.match(r'^\|\s*\*\*[१२३४५६७८९०]+\*\*\s*\|', line))
-            
-        elif "Manmaiju" in source_doc or "Tokha" in source_doc or "tokha" in source_doc:
-            import re
-            return line.startswith('###') or line.startswith('####') or bool(re.match(r'^[१२३४५६७८९०]+\.\s+साविक', line))
-            
-        else:
-            # Fallback: Sliding window behavior, just split every 200 lines blindly if no matching rule
-            return len(current_chunk) >= 200
-
-    for line in table_lines:
-        if current_chunk and is_boundary(line, current_chunk):
-            chunks.append(header + "\n\n" + "\n".join(current_chunk))
-            current_chunk = []
-        current_chunk.append(line)
-
-    if current_chunk:
-        chunks.append(header + "\n\n" + "\n".join(current_chunk))
-        
-    # Fallback if chunks are empty for some reason
-    if not chunks:
-        chunks = [text]
-        
-    return chunks
 
 
 def filter_markdown_to_area(text: str, area_filter: str | None) -> str:
@@ -373,6 +303,10 @@ def extract_landmarks(client, description: str, rule_type: str) -> list[dict]:
     if cache_key in LANDMARKS_CACHE:
         return LANDMARKS_CACHE[cache_key]
         
+    from google.genai import types
+    import tenacity
+    from google.genai.errors import APIError
+    
     prompt = f"""
     Interpret this Nepali land valuation geographic description using Google Maps.
     The rule type is: {rule_type}
@@ -391,17 +325,27 @@ def extract_landmarks(client, description: str, rule_type: str) -> list[dict]:
       ]
     }}
     """
-    from google.genai import types
+    
     config = types.GenerateContentConfig(
         tools=[types.Tool(google_maps=types.GoogleMaps())],
         temperature=0
     )
-    try:
-        response = client.models.generate_content(
-            model="gemini-3.1-flash-lite",
+    
+    @tenacity.retry(
+        stop=tenacity.stop_after_attempt(5),
+        wait=tenacity.wait_exponential(multiplier=2, min=0.6, max=60),
+        retry=tenacity.retry_if_exception_type(Exception),
+        reraise=True
+    )
+    def call_gemini():
+        return client.models.generate_content(
+            model="gemini-3.5-flash",
             contents=prompt,
             config=config
         )
+        
+    try:
+        response = call_gemini()
         txt = response.text.strip()
         if txt.startswith("```"):
             txt = txt.split("\n", 1)[1]
@@ -482,10 +426,7 @@ def process_documents(
             source_doc = os.path.basename(file)
             text = filter_markdown_to_area(text, area_filter)
             file_rules = []
-            if disable_chunking:
-                chunks = [text]
-            else:
-                chunks = chunk_markdown_document(text, source_doc)
+            chunks = [text]  # Always send the whole document at once (no chunking)
             
             import concurrent.futures
             
@@ -520,36 +461,36 @@ def process_documents(
         return
         
     # 2. Extract Geometries
+    extract_geometries(all_rules, out_shp, gemini_client)
+
+def extract_geometries(all_rules: list[dict], out_shp: str, gemini_client=None):
     gemini_client = gemini_client or get_gemini_client()
     print("Extracting Geometries with Google Maps + OSRM...")
     spatial_rules = []
     default_rules = []
-    
+
     for rule in tqdm(all_rules):
         loc = rule.get("location", {})
         val = rule.get("valuation", {})
         geo_type = loc.get("geographic_type", "route")
-        
+    
         if val.get("is_default_rate") or geo_type == "ward":
             default_rules.append(rule)
             continue
-            
+        
         route_info = loc.get("route_description_np", "")
         if not route_info:
             continue
-            
-        # Add rate limit sleep for Gemini free tier geocoding (15 RPM)
-        time.sleep(4.2)
-            
+        
         landmarks = extract_landmarks(gemini_client, route_info, geo_type)
         if not landmarks:
             continue
-            
+        
         # OSRM expects (lon, lat)
         coords = [(lm["longitude"], lm["latitude"]) for lm in landmarks if "longitude" in lm and "latitude" in lm]
         if not coords:
             continue
-            
+        
         geom = None
         if geo_type == "route":
             route_coords = get_osrm_route(coords)
@@ -564,101 +505,116 @@ def process_documents(
                 geom = LineString(coords)
             else:
                 geom = MultiPoint(coords).convex_hull
-                
+            
+            if geo_type == "area" and geom and not geom.is_empty:
+                import geopandas as gpd
+                # Project to metric CRS (UTM 45N for Nepal), buffer 500m, project back
+                temp_gdf = gpd.GeoDataFrame([{"geometry": geom}], crs="EPSG:4326")
+                temp_gdf = temp_gdf.to_crs(epsg=32645)
+                temp_gdf["geometry"] = temp_gdf.geometry.buffer(500)
+                temp_gdf = temp_gdf.to_crs(epsg=4326)
+                geom = temp_gdf.geometry.iloc[0]
+            
         if geom and not geom.is_empty:
             rule["geometry"] = geom
             spatial_rules.append(rule)
-            
+        
     # 3. Load Admin Boundaries for Default Rules
     admin_gdf = None
     admin_path = Path("data/raw/gis/Kathmandu.shp")
     if admin_path.exists():
         admin_gdf = gpd.read_file(admin_path, engine="pyogrio")
         admin_gdf = admin_gdf.to_crs(epsg=4326)
-    
+
     # 4. Build Valuation Zones
     # We will build layers and assign priorities. 
     # Priority 1: Routes
     # Priority 2: Areas
     # Priority 3: Defaults (Ward polygons)
-    
+
     for rule in default_rules:
         if admin_gdf is not None:
             loc = rule.get("location", {}).get("administrative_bounds", {})
             mun_name = loc.get("current_municipality", "").lower()
             wards = loc.get("current_wards", [])
-            
+        
             # Filter admin_gdf
             mask = admin_gdf.geometry.is_valid
-            
+        
             # Since user provides Nepali strings for current_municipality, matching against English admin_gdf is tricky.
             # We will rely primarily on Ward_No matching if provided. If we have to match municipality, 
             # we check if the first few English letters match if the AI happens to output English, 
             if wards:
                 ward_strs = [str(w) for w in wards]
                 mask = mask & admin_gdf["Ward_No"].astype(str).isin(ward_strs)
-                
+            
             if mun_name:
                 mun_mask = admin_gdf["Mun_Name"].str.lower().str.contains(mun_name, na=False)
                 if mun_mask.any():
                     mask = mask & mun_mask
-                
+            
             matched_polys = admin_gdf[mask]
             if not matched_polys.empty:
                 # Union the matching polygons
                 rule["geometry"] = matched_polys.union_all()
                 spatial_rules.append(rule)
-        
+    
     out_shp_path = Path(out_shp)
     out_shp_path.parent.mkdir(parents=True, exist_ok=True)
-    
+
     if not spatial_rules:
         print(f"Writing 0 spatial rules to {out_shp_path}...")
         return
-        
-    print(f"Writing {len(spatial_rules)} spatial rules to {out_shp_path}...")
     
+    print(f"Writing {len(spatial_rules)} spatial rules to {out_shp_path}...")
+
     rows = []
     for rule in spatial_rules:
         geom = rule.get("geometry")
         if geom is None or geom.is_empty:
             continue
-            
+        
         loc = rule.get("location", {})
         geo_type = loc.get("geographic_type", "route")
-        
+    
         priority = 3
         if geo_type == "route":
             priority = 1
         elif geo_type in ["area", "landmark"]:
             priority = 2
-            
+        
         track = rule.get("tracking", {})
         val = rule.get("valuation", {})
         surf = val.get("rates_by_surface", {})
+        wid = val.get("rates_by_width", {})
         meta = rule.get("document_metadata", {})
-        
+    
         rows.append({
             "rule_id": str(rule.get("record_id", ""))[:50],
             "doc": str(rule.get("source_doc", ""))[:50],
             "f_year": str(meta.get("fiscal_year", "")),
             "office": str(meta.get("issuing_office", "")),
             "sn_num": str(track.get("sn_or_nirnaya_number", "")),
+            "applies_to": ",".join(track.get("applies_to", [])) if isinstance(track.get("applies_to"), list) else str(track.get("applies_to", "")),
             "m_rate": float(surf.get("main_road") or 0.0),
             "p_rate": float(surf.get("pitch_road") or 0.0),
             "k_rate": float(surf.get("kachchi_gravel") or 0.0),
             "g_rate": float(surf.get("goreto_road") or 0.0),
             "no_rd": float(surf.get("no_road") or 0.0),
             "aux_p": float(surf.get("auxiliary_pitch") or 0.0),
+            "w_below4": float(wid.get("below_4m") or 0.0),
+            "w_4to6": float(wid.get("4_to_6m") or 0.0),
+            "w_6to8": float(wid.get("6_to_8m") or 0.0),
+            "w_above8": float(wid.get("above_8m") or 0.0),
             "desc": str(track.get("raw_description", "")),
             "reasoning": str(track.get("reasoning", "")),
             "priority": int(priority),
             "geometry": geom
         })
-        
+    
     if rows:
         gdf = gpd.GeoDataFrame(rows, crs="EPSG:4326")
-        
+    
         # QGIS struggles with mixed geometry types in a single GPKG layer.
         # We will split the GeoDataFrame by geometry type and write to separate layers.
         geom_types = gdf.geometry.type.unique()
@@ -666,7 +622,7 @@ def process_documents(
             sub_gdf = gdf[gdf.geometry.type == gtype]
             layer_name = f"valuation_{gtype.lower()}s"
             sub_gdf.to_file(out_shp_path, driver="GPKG", layer=layer_name)
-            
+        
         print(f"Successfully generated {out_shp_path} with layers for {geom_types}")
 
 if __name__ == "__main__":

@@ -13,3 +13,12 @@ outputs/**/*.csv
 
 .DS_Store
 Thumbs.db
+
+# Additional ignores
+*.zip
+graphify-out/
+datasets_ready/
+.agents/
+parsed_*.json
+test_*.py
+fix*.py
