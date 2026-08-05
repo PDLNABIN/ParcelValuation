@@ -27,7 +27,7 @@ def process_markdown(md_path: Path, gemini_key: str):
     console.print(f"[bold cyan]Processing entire document ({len(md_text)} chars) with Gemini 3.5 Flash Lite...[/bold cyan]")
     
     @tenacity.retry(
-        stop=tenacity.stop_after_attempt(5),
+        stop=tenacity.stop_after_attempt(15),
         wait=tenacity.wait_exponential(multiplier=2, min=5, max=60),
         retry=tenacity.retry_if_exception_type(Exception),
         before_sleep=lambda rs: console.print(f"[yellow]Retry {rs.attempt_number}/5 for generation, waiting...[/yellow]"),
@@ -35,7 +35,7 @@ def process_markdown(md_path: Path, gemini_key: str):
     )
     def robust_generate(prompt):
         return client.models.generate_content(
-            model="gemini-3.5-flash",
+            model="gemini-3.5-flash-lite",
             contents=prompt,
             config=types.GenerateContentConfig(
                 response_mime_type="application/json",

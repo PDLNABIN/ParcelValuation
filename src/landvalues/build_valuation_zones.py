@@ -45,7 +45,7 @@ def parse_markdown_to_rules(gemini_client, text: str, source_doc: str | None = N
     for attempt in range(5):
         try:
             response = gemini_client.models.generate_content(
-                model="gemini-3.5-flash",
+                model="gemini-3.5-flash-lite",
                 contents=prompt,
                 config=config
             )
@@ -332,14 +332,14 @@ def extract_landmarks(client, description: str, rule_type: str) -> list[dict]:
     )
     
     @tenacity.retry(
-        stop=tenacity.stop_after_attempt(5),
-        wait=tenacity.wait_exponential(multiplier=2, min=0.6, max=60),
+        stop=tenacity.stop_after_attempt(15),
+        wait=tenacity.wait_exponential(multiplier=2, min=4.2, max=60),
         retry=tenacity.retry_if_exception_type(Exception),
         reraise=True
     )
     def call_gemini():
         return client.models.generate_content(
-            model="gemini-3.5-flash",
+            model="gemini-3.5-flash-lite",
             contents=prompt,
             config=config
         )
