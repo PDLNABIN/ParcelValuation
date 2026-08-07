@@ -188,10 +188,3 @@ def assign_values_to_parcels(
     parcels.to_file(out_path, driver="GPKG", layer="valued_parcels")
     print("Done!")
 
-if __name__ == "__main__":
-    assign_values_to_parcels(
-        parcel_gpkg="data/raw/gis/ParcelMaps.gpkg",
-        val_gpkg="outputs/valuation_rules/valuation_zones.gpkg",
-        road_gpkg="data/raw/gis/KTM_PARCEL_ROAD.gpkg",
-        out_gpkg="outputs/valuation_rules/Valued_Parcels_Precise.gpkg"
-    )

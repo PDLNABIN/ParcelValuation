@@ -1,15 +1,12 @@
 import os
 import json
 import glob
-import argparse
 import requests
-import sys
 import time
 import re
 from pathlib import Path
 from tqdm import tqdm
-import geopandas as gpd
-from shapely.geometry import LineString, Point, Polygon, MultiPoint
+from shapely.geometry import LineString, Point, MultiPoint
 from landvalues.valuation_prompts import build_extraction_prompt, office_slug_for_source
 
 def get_gemini_client():
@@ -18,16 +15,6 @@ def get_gemini_client():
     if not api_key:
         raise ValueError("Missing API key")
     return genai.Client(api_key=api_key)
-
-def get_openai_client():
-    from openai import OpenAI
-    api_key = os.environ.get("NVIDIA_API_KEY")
-    if not api_key:
-        raise ValueError("Missing NVIDIA API key")
-    return OpenAI(
-        base_url="https://integrate.api.nvidia.com/v1",
-        api_key=api_key
-    )
 
 def _get_prompt(text: str, source_doc: str | None = None) -> str:
     return build_extraction_prompt(text, source_doc)
@@ -78,61 +65,6 @@ def parse_markdown_to_rules(gemini_client, text: str, source_doc: str | None = N
                 time.sleep(5)
                 
     return []
-
-def parse_markdown_to_rules_nim(text: str, source_doc: str | None = None) -> list[dict]:
-    prompt = _get_prompt(text, source_doc)
-    
-    import requests
-    invoke_url = "https://integrate.api.nvidia.com/v1/chat/completions"
-    
-    # User provided key for Gemma 4
-    api_key = os.environ.get("NVIDIA_API_KEY")
-    
-    headers = {
-        "Authorization": f"Bearer {api_key}",
-        "Accept": "application/json",
-    }
-
-    payload = {
-      "model": "google/gemma-4-31b-it",
-      "messages": [
-        {
-          "role": "user",
-          "content": prompt
-        }
-      ],
-      "temperature": 1,
-      "top_p": 0.95,
-      "max_tokens": 16384,
-      "stream": False
-    }
-
-    try:
-        response = requests.post(invoke_url, headers=headers, json=payload, stream=False)
-        response_json = response.json()
-        
-        if "choices" not in response_json or not response_json["choices"]:
-            print(f"NIM Error Response: {response_json}")
-            return []
-            
-        txt = response_json["choices"][0]["message"].get("content", "").strip()
-        
-        import re
-        match = re.search(r'\{.*\}', txt, re.DOTALL)
-        if match:
-            txt = match.group(0)
-            
-        data = json.loads(txt)
-        records = data.get("records", [])
-            
-        return records
-    except Exception as e:
-        print(f"Failed to parse JSON from NIM (gemma): {e}")
-        return []
-
-
-
-
 
 def filter_markdown_to_area(text: str, area_filter: str | None) -> str:
     if not area_filter:
@@ -433,15 +365,12 @@ def process_documents(
             def process_chunk(args):
                 i, chunk = args
                 print(f"  -> Processing chunk {i+1}/{len(chunks)}")
-                if parser_type == "gemini":
-                    # Free tier Gemini has strict RPM limits, so we still sleep slightly but let the backoff handle 429s
-                    time.sleep(2) 
-                    return parse_markdown_to_rules(gemini_client, chunk, source_doc)
-                else:
-                    return parse_markdown_to_rules_nim(chunk, source_doc)
+                # Free tier Gemini has strict RPM limits, so we still sleep slightly but let the backoff handle 429s
+                time.sleep(2)
+                return parse_markdown_to_rules(gemini_client, chunk, source_doc)
 
             # Use ThreadPoolExecutor to run chunks in parallel
-            max_workers = 3 if parser_type == "gemini" else 5
+            max_workers = 3
             with concurrent.futures.ThreadPoolExecutor(max_workers=max_workers) as executor:
                 results = list(executor.map(process_chunk, enumerate(chunks)))
                 
@@ -520,6 +449,7 @@ def extract_geometries(all_rules: list[dict], out_shp: str, gemini_client=None):
             spatial_rules.append(rule)
         
     # 3. Load Admin Boundaries for Default Rules
+    import geopandas as gpd
     admin_gdf = None
     admin_path = Path("data/raw/gis/Kathmandu.shp")
     if admin_path.exists():
@@ -625,34 +555,3 @@ def extract_geometries(all_rules: list[dict], out_shp: str, gemini_client=None):
         
         print(f"Successfully generated {out_shp_path} with layers for {geom_types}")
 
-if __name__ == "__main__":
-    from dotenv import load_dotenv
-    load_dotenv(".env", override=True)
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--docs-dir", type=Path, default="data/raw/valuation_docs")
-    parser.add_argument("--out-shp", type=Path, default="outputs/valuation_rules/valuation_zones.gpkg")
-    parser.add_argument("--parser", type=str, choices=["gemini", "nim"], default="gemini", help="Which LLM to use for markdown parsing")
-    parser.add_argument("--test", action="store_true", help="Run only on a single file for testing")
-    parser.add_argument("--refresh-cache", action="store_true", help="Regenerate parsed valuation rules instead of loading the existing cache")
-    parser.add_argument("--parse-only", action="store_true", help="Only generate/load parsed JSON rules; skip geometry extraction")
-    parser.add_argument("--source-filter", type=str, default=None, help="Only parse Markdown files whose filename contains this text, e.g. Tokha or Manmaiju")
-    parser.add_argument("--area-filter", type=str, default=None, help="Only parse the Markdown heading section whose heading contains this text")
-    parser.add_argument("--disable-chunking", action="store_true", help="Pass the entire Markdown file to the LLM at once instead of semantic chunking")
-    args = parser.parse_args()
-    
-    # Patch sys.argv for the process_documents check
-    if args.test:
-        import sys
-        if "test" not in sys.argv:
-            sys.argv.append("test")
-            
-    process_documents(
-        args.docs_dir,
-        args.out_shp,
-        args.parser,
-        refresh_cache=args.refresh_cache,
-        parse_only=args.parse_only,
-        source_filter=args.source_filter,
-        area_filter=args.area_filter,
-        disable_chunking=args.disable_chunking,
-    )

@@ -30,7 +30,7 @@ def process_markdown(md_path: Path, gemini_key: str):
         stop=tenacity.stop_after_attempt(15),
         wait=tenacity.wait_exponential(multiplier=2, min=5, max=60),
         retry=tenacity.retry_if_exception_type(Exception),
-        before_sleep=lambda rs: console.print(f"[yellow]Retry {rs.attempt_number}/5 for generation, waiting...[/yellow]"),
+        before_sleep=lambda rs: console.print(f"[yellow]Retry {rs.attempt_number}/15 for generation, waiting...[/yellow]"),
         reraise=True
     )
     def robust_generate(prompt):

@@ -1,8 +1,8 @@
 from __future__ import annotations
 
-import argparse
 import math
 from pathlib import Path
+from argparse import Namespace
 from typing import Any
 
 import pandas as pd
@@ -80,7 +80,7 @@ def yes_no(value: bool) -> str:
     return "true" if value else "false"
 
 
-def extract(args: argparse.Namespace) -> pd.DataFrame:
+def extract(args: Namespace) -> pd.DataFrame:
     data_dir = Path(args.data_dir)
     parcel_path = data_dir / args.parcels
     road_path = data_dir / args.roads
@@ -183,32 +183,4 @@ def data_quality_flags(admin: Feature | None, nearest_distance: float | None, ne
     return ";".join(reasons)
 
 
-def main() -> None:
-    parser = argparse.ArgumentParser(description="Extract GIS facts needed for parcel valuation.")
-    parser.add_argument("--data-dir", default="data/raw/gis")
-    parser.add_argument("--parcels", default="ParcelMaps.gpkg")
-    parser.add_argument("--roads", default="KTM_PARCEL_ROAD.gpkg")
-    parser.add_argument("--admin", default="Kathmandu.shp")
-    parser.add_argument("--output", default="outputs/facts/parcel_facts.csv")
-    parser.add_argument("--xlsx", default="outputs/facts/parcel_facts.xlsx")
-    parser.add_argument("--touch-tolerance-m", type=float, default=3.0)
-    parser.add_argument("--nearest-review-m", type=float, default=30.0)
-    parser.add_argument("--area-name-search-m", type=float, default=150.0)
-    parser.add_argument("--limit", type=int, default=0)
-    args = parser.parse_args()
-
-    df = extract(args)
-    output = Path(args.output)
-    output.parent.mkdir(parents=True, exist_ok=True)
-    df_csv = df.drop(columns=["geometry"])
-    df_csv.to_csv(output, index=False, encoding="utf-8-sig")
-    if args.xlsx:
-        xlsx = Path(args.xlsx)
-        xlsx.parent.mkdir(parents=True, exist_ok=True)
-        df_csv.to_excel(xlsx, index=False)
-    print(f"Wrote {len(df):,} parcel fact rows to {output}")
-
-
-if __name__ == "__main__":
-    main()
 
